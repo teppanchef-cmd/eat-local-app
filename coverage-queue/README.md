@@ -19,6 +19,18 @@ How an uncovered ZIP gets deals (the honest pipeline — the app does NOT scrape
      ship the card with no image and say so in the note).
    - Add deals to `deals.json` with `kind:"local"`, correct `lat`/`lng`, and
      `city` set to the business's city. Add the ZIP to `zipCenters`.
+   - Also add verified NEAREST CHAIN addresses for that ZIP: for each chain
+     in `deals.json` with a `nearest` map (McDonald's, Wendy's, Domino's,
+     Taco Bell, Burger King, Wienerschnitzel), find the single closest real
+     location to the ZIP center (Places connector or the chain's official
+     store locator — record the source) and add `nearest: {"<ZIP>": "<address>"}`
+     to every deal of that chain. Until that is done, cards for the ZIP show
+     a "Find the nearest <chain> near <ZIP>" Google Maps search link — never
+     print an unverified address.
+   - Every deal (local and chain) needs a `url`: the official deal / specials
+     / happy-hour page for that deal (or the business's official homepage if
+     no deal page exists). Verify the URL opens before adding it; if a
+     business has no usable official page at all, leave `url` off and note it.
    - Mark the ZIP done in `queue.json` (status + deals added + date).
 4. Push to GitHub -> Render redeploys -> re-test that ZIP live plus two
    unseeded ZIPs before telling Jono it is covered.
