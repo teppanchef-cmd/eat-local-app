@@ -220,7 +220,12 @@ class Handler(BaseHTTPRequestHandler):
         ext = os.path.splitext(filepath)[1]
         with open(filepath, "rb") as f:
             body = f.read()
-        cache = "no-cache" if filepath.endswith("index.html") else "public, max-age=3600"
+        # Code files (html/js/css/sw/manifest) must revalidate on every load so
+        # deploys reach returning visitors immediately — a 1h edge cache on
+        # app.js served the old version for an hour after the Dec 21 deploy.
+        # Images keep the long cache; they change by filename.
+        code_files = ("index.html", "app.js", "styles.css", "sw.js", "manifest.webmanifest")
+        cache = "no-cache" if filepath.endswith(code_files) else "public, max-age=3600"
         self._send(200, body, MIME.get(ext, "application/octet-stream"), {"Cache-Control": cache})
 
     # ---------- POST ----------
