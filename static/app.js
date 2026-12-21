@@ -45,30 +45,44 @@ function render() {
   const cuisine = document.getElementById("cuisineFilter").value;
   const cat = document.getElementById("catFilter").value;
   const radius = parseFloat(document.getElementById("radiusFilter").value);
-  const matches = (d, dist) =>
-    (!cuisine || d.cuisine === cuisine) &&
-    (!cat || d.category === cat) &&
-    (dist == null || dist <= radius);
+  const filterOK = d => (!cuisine || d.cuisine === cuisine) && (!cat || d.category === cat);
 
   const locals = [], chains = [];
   for (const d of DATA.deals) {
-    let dist = null;
-    if (center && d.lat != null) dist = haversine(center.lat, center.lng, d.lat, d.lng);
-    if (d.kind === "franchise" && d.lat == null) dist = null; // nationwide: always show
-    if (!matches(d, dist)) continue;
-    (d.kind === "local" ? locals : chains).push({ d, dist });
+    if (!filterOK(d)) continue;
+    if (d.kind === "local") {
+      // Local deals show ONLY when the searched ZIP resolved to a real place
+      // and the deal is actually within the chosen radius of it.
+      if (!center || d.lat == null) continue;
+      const dist = haversine(center.lat, center.lng, d.lat, d.lng);
+      if (dist > radius) continue;
+      locals.push({ d, dist });
+    } else {
+      // Franchise: with a verified location, it must be within radius too;
+      // nationwide offers (no location) always show.
+      if (d.lat == null) { chains.push({ d, dist: null }); continue; }
+      if (!center) continue;
+      const dist = haversine(center.lat, center.lng, d.lat, d.lng);
+      if (dist > radius) continue;
+      chains.push({ d, dist });
+    }
   }
-  locals.sort((a, b) => (a.dist ?? 1e9) - (b.dist ?? 1e9));
+  locals.sort((a, b) => a.dist - b.dist);
+  chains.sort((a, b) => (a.dist ?? 1e9) - (b.dist ?? 1e9));
   document.getElementById("localDeals").innerHTML =
     locals.length ? locals.map(x => card(x.d, x.dist)).join("") :
     `<div class="card muted">No verified local deals within this distance yet.</div>`;
   document.getElementById("chainDeals").innerHTML =
     chains.length ? chains.map(x => card(x.d, x.dist)).join("") :
     `<div class="card muted">No chain offers match these filters.</div>`;
-  const hasLocalCoverage = center && DATA.deals.some(d => d.kind === "local" && d.lat != null &&
+  const hasLocalCoverage = !!center && DATA.deals.some(d => d.kind === "local" && d.lat != null &&
     haversine(center.lat, center.lng, d.lat, d.lng) <= 15);
-  document.getElementById("comingSoon").hidden = !(center && !hasLocalCoverage);
-  document.getElementById("areaLabel").textContent = center ? ("Showing deals near " + center.label) : "";
+  const cs = document.getElementById("comingSoon");
+  cs.hidden = hasLocalCoverage;
+  if (!hasLocalCoverage && center) {
+    cs.querySelector("h2").textContent = "Local deals are coming to " + center.label;
+  }
+  if (center) document.getElementById("areaLabel").textContent = "Showing deals near " + center.label;
 }
 
 async function init() {
@@ -93,19 +107,37 @@ async function init() {
   render();
 }
 
-function setZip(zip, doRender = true) {
+async function setZip(zip, doRender = true) {
   currentZip = zip;
-  const c = DATA.zipCenters[zip];
-  center = c ? { lat: c.lat, lng: c.lng, label: c.label + " " + zip } : null;
-  if (!c && /^\d{5}$/.test(zip)) center = null; // unknown ZIP: national offers + coming-soon
+  const c = (DATA.zipCenters || {})[zip];
+  if (c) {
+    center = { lat: c.lat, lng: c.lng, label: c.label + " " + zip };
+  } else {
+    // Resolve ANY US ZIP against the full server-side ZIP database.
+    center = null;
+    try {
+      const r = await fetch("/api/zip?zip=" + encodeURIComponent(zip));
+      if (r.ok) {
+        const j = await r.json();
+        if (j.found) center = { lat: j.lat, lng: j.lng, label: j.city + ", " + j.state + " " + zip };
+      }
+    } catch { /* offline: center stays null, locals stay hidden */ }
+    if (!center) {
+      document.getElementById("areaLabel").textContent = "ZIP " + zip + " not found — check the number and try again.";
+      // still render: no locals without a resolved center, chains nationwide only
+      const cs = document.getElementById("comingSoon");
+      if (DATA) { /* render() below shows the empty-local state */ }
+    }
+  }
   if (doRender) render();
 }
 
-document.getElementById("searchForm").addEventListener("submit", e => {
+document.getElementById("searchForm").addEventListener("submit", async e => {
   e.preventDefault();
   const zip = document.getElementById("zipInput").value.trim();
   if (!/^\d{5}$/.test(zip)) { document.getElementById("areaLabel").textContent = "Please enter a 5-digit ZIP."; return; }
-  setZip(zip);
+  document.getElementById("areaLabel").textContent = "Finding deals near " + zip + "…";
+  await setZip(zip);
 });
 ["cuisineFilter", "radiusFilter", "catFilter"].forEach(id =>
   document.getElementById(id).addEventListener("change", render));
