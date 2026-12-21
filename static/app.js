@@ -12,14 +12,33 @@ function esc(s) {
   return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
+function mapsDir(dest) {
+  return "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(dest);
+}
+function mapsSearch(q) {
+  return "https://www.google.com/maps/search/" + encodeURIComponent(q);
+}
+
 function card(d, dist) {
   const price = d.price ? `<span class="price">${esc(d.price)}</span>` : "";
   const distTxt = (dist != null && isFinite(dist)) ? `<span class="dist">${dist.toFixed(1)} mi</span>` : "";
-  let addr = d.address || "";
-  if (d.nearest) {
-    const nearZip = nearestZipFor(d);
-    if (nearZip) addr = "Nearest: " + d.nearest[nearZip];
+  // Address block: the displayed address is ALWAYS a clickable Google Maps
+  // directions link. Chains with a verified nearest address on file for the
+  // searched ZIP show that address; chains without one show a "Find the
+  // nearest … near <ZIP>" Maps search link instead of a fake address.
+  let addrHtml = "";
+  const nearZip = nearestZipFor(d);
+  if (nearZip && d.nearest && d.nearest[nearZip]) {
+    const na = d.nearest[nearZip];
+    addrHtml = `<div class="addr">📍 <a class="dir-link" href="${mapsDir(d.business + " " + na)}" target="_blank" rel="noopener">Nearest: ${esc(na)} — Get directions</a> ${distTxt}</div>`;
+  } else if (d.address && d.address !== "Participating locations · Nationwide") {
+    addrHtml = `<div class="addr">📍 <a class="dir-link" href="${mapsDir(d.business + " " + d.address)}" target="_blank" rel="noopener">${esc(d.address)} — Get directions</a> ${distTxt}</div>`;
+  } else if (d.kind === "franchise" && currentZip) {
+    addrHtml = `<div class="addr">📍 <a class="dir-link" href="${mapsSearch(d.business + " near " + currentZip)}" target="_blank" rel="noopener">Find the nearest ${esc(d.business)} near ${esc(currentZip)} →</a></div>`;
+  } else if (d.address) {
+    addrHtml = `<div class="addr">📍 ${esc(d.address)} ${distTxt}</div>`;
   }
+  const dealLink = d.url ? `<div class="deal-link-row"><a class="deal-link" href="${esc(d.url)}" target="_blank" rel="noopener">View deal →</a></div>` : "";
   const photo = d.image ? `<img class="photo" src="/${esc(d.image)}" alt="${esc(d.business)} — ${esc(d.title)}" loading="lazy">` : "";
   const photocap = d.image ? `<div class="photocap">Photo of the items in this offer.</div>` : "";
   return `<article class="card deal${d.image ? " has-photo" : ""}">
@@ -30,9 +49,10 @@ function card(d, dist) {
     <div class="title">${esc(d.title)}</div>
     ${d.priceNote ? `<div class="muted">${esc(d.priceNote)}</div>` : ""}
     <p>${esc(d.description || "")}</p>
-    ${addr ? `<div class="addr">📍 ${esc(addr)} ${distTxt}</div>` : ""}
+    ${addrHtml}
     ${d.hours ? `<div class="muted">🕐 ${esc(d.hours)}</div>` : ""}
     ${d.note ? `<div class="muted">${esc(d.note)}</div>` : ""}
+    ${dealLink}
     <div class="src">${esc(d.tag || "")} · Source: ${esc(d.source || "")}</div>
     </div>
   </article>`;

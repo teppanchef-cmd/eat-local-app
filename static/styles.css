@@ -41,6 +41,10 @@ main { padding: 10px 14px 34px; max-width: 1120px; margin: 0 auto; }
 .title { font-weight: 800; font-size: 16px; margin-top: 2px; }
 .muted { color: var(--dim); font-size: 13.5px; }
 .addr { font-size: 14px; margin-top: 4px; }
+.dir-link { color: var(--pine); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.deal-link-row { margin-top: 8px; }
+.deal-link { color: var(--accent); font-weight: 800; font-size: 14.5px; text-decoration: none; }
+.deal-link:hover, .dir-link:hover { text-decoration: underline; }
 .dist { color: var(--accent); font-weight: 700; }
 .src { margin-top: 8px; font-size: 12px; color: #9b8b7d; }
 .notice { border-color: var(--accent); background: var(--sand); margin-top: 16px; }
