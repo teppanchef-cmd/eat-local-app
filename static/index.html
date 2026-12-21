@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eat Local — Eat local. Spend wisely.</title>
+<meta name="description" content="Local restaurant deals and chain offers near your ZIP. Eat local. Spend wisely.">
+<meta name="theme-color" content="#b3392e">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="logo">🍣 Eat Local</div>
+  <h1>Eat local. Spend wisely.</h1>
+  <p class="tag">Real deals from local spots near you — plus the best chain offers. Two-thirds local, one-third franchise.</p>
+  <form id="searchForm" class="search">
+    <input id="zipInput" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="Enter ZIP code" aria-label="ZIP code">
+    <button type="submit">Find deals</button>
+  </form>
+  <div id="areaLabel" class="area"></div>
+  <div class="filters">
+    <select id="cuisineFilter" aria-label="Cuisine">
+      <option value="">All cuisines</option>
+    </select>
+    <select id="radiusFilter" aria-label="Distance">
+      <option value="5">Within 5 mi</option>
+      <option value="10" selected>Within 10 mi</option>
+      <option value="25">Within 25 mi</option>
+      <option value="9999">Any distance</option>
+    </select>
+    <select id="catFilter" aria-label="Type">
+      <option value="">All deals</option>
+      <option value="happy_hour">Happy hour</option>
+      <option value="meal">Meals</option>
+      <option value="coupon">Coupons</option>
+      <option value="app_offer">App offers</option>
+    </select>
+  </div>
+</header>
+
+<main>
+  <section id="comingSoon" class="card notice" hidden>
+    <h2>Local deals are coming to your area</h2>
+    <p>We don't have verified local deals for this ZIP yet — no made-up specials here. Join the list below and we'll email you when local deals launch near you. The nationwide chain offers still apply:</p>
+  </section>
+
+  <h2 class="section-title" id="localTitle">Local deals</h2>
+  <div id="localDeals" class="list"></div>
+
+  <h2 class="section-title">Chain offers near you</h2>
+  <div id="chainDeals" class="list"></div>
+
+  <section class="card signup" id="signupCard">
+    <h2>Get deals in your inbox</h2>
+    <p>Join free — we'll save your email for deal alerts and local finds. No password, no spam.</p>
+    <a id="googleBtn" class="google-btn" href="/auth/google">
+      <span class="g">G</span> Continue with Google
+    </a>
+    <div id="googleNote" class="note" hidden>Google sign-in is coming soon — email sign-up below works today.</div>
+    <div class="or">or</div>
+    <form id="signupForm">
+      <input id="suEmail" type="email" required placeholder="Email address" aria-label="Email address">
+      <input id="suName" type="text" placeholder="Name (optional)" aria-label="Name">
+      <input id="suZip" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="Home ZIP (optional)" aria-label="Home ZIP">
+      <button type="submit">Join the list</button>
+    </form>
+    <div id="signupMsg" class="msg" role="status"></div>
+  </section>
+
+  <p class="foot">Deals verified from the source shown on each card. Prices vary by location — check with the restaurant. Install: iPhone Safari → Share → Add to Home Screen · Android Chrome → Install app.</p>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
