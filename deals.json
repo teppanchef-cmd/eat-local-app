@@ -4,9 +4,11 @@
    "address": "12394 Limonite Ave #110, Eastvale, CA",
    "business": "Toro Sushi by Jono's",
    "category": "happy_hour",
+   "city": "Eastvale",
    "cuisine": "Japanese",
    "description": "One eligible appetizer: edamame, five-piece gyoza or three-piece shrimp tempura, among other choices.",
    "hours": "Mon-Thu 11:30 AM-7 PM; Fri-Sun 11:30 AM-5 PM PT",
+   "image": "img/toro-appetizers.jpg",
    "kind": "local",
    "lat": 33.963,
    "lng": -117.564,
@@ -16,16 +18,17 @@
    "source": "Toro Sushi by Jono's · @toro_sushi_teppanyaki · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Happy-hour appetizers",
-   "image": "img/toro-appetizers.jpg",
-   "city": "Eastvale"
+   "url": "http://sushiotoro.com/"
   },
   {
    "address": "12394 Limonite Ave #110, Eastvale, CA",
    "business": "Toro Sushi by Jono's",
    "category": "happy_hour",
+   "city": "Eastvale",
    "cuisine": "Japanese",
    "description": "Five-piece happy-hour Toro roll with krab, cucumber, avocado and shrimp tempura, topped with tuna and sauces.",
    "hours": "Mon-Thu 11:30 AM-7 PM; Fri-Sun 11:30 AM-5 PM PT",
+   "image": "img/toro-roll.jpg",
    "kind": "local",
    "lat": 33.963,
    "lng": -117.564,
@@ -35,16 +38,17 @@
    "source": "Toro Sushi by Jono's · @toro_sushi_teppanyaki · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Toro roll · 5 pieces",
-   "image": "img/toro-roll.jpg",
-   "city": "Eastvale"
+   "url": "http://sushiotoro.com/"
   },
   {
    "address": "1161 Hidden Valley Pkwy #107, Norco, CA",
    "business": "Jono's Japanese Restaurant",
    "category": "happy_hour",
+   "city": "Norco",
    "cuisine": "Japanese",
    "description": "Happy-hour specials on appetizers, rolls and more at Jono's Norco store — same happy-hour hours as Eastvale, every day of the week.",
    "hours": "Mon-Thu 11:30 AM-7 PM; Fri-Sun 11:30 AM-5 PM PT",
+   "image": "img/jonos-norco.jpg",
    "kind": "local",
    "lat": 33.931,
    "lng": -117.548,
@@ -54,16 +58,17 @@
    "source": "Jono's Japanese Restaurant · @jonosjapanese · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Happy hour at Jono's Norco",
-   "image": "img/jonos-norco.jpg",
-   "city": "Norco"
+   "url": "http://www.jonosjapanese.com/"
   },
   {
    "address": "14135 Limonite Ave, Suite 240, Eastvale, CA",
    "business": "Bushfire Kitchen · Eastvale",
    "category": "meal",
+   "city": "Eastvale",
    "cuisine": "American",
    "description": "Grilled flour tortillas filled with cage-free chicken, pickled red onion, housemade jalapeño aioli and a blend of melted cheddar and Monterey Jack cheese.",
    "hours": "Every day 2-5 PM PT",
+   "image": "img/bushfire-quesadilla.jpg",
    "kind": "local",
    "lat": 33.963,
    "lng": -117.564,
@@ -73,16 +78,17 @@
    "source": "Bushfire Kitchen — official happy-hour page · checked Dec 20, 2026",
    "tag": "Family restaurant group",
    "title": "Happy-hour chicken quesadilla",
-   "image": "img/bushfire-quesadilla.jpg",
-   "city": "Eastvale"
+   "url": "https://www.bushfirekitchen.com/happyhour"
   },
   {
    "address": "14135 Limonite Ave, Suite 240, Eastvale, CA",
    "business": "Bushfire Kitchen · Eastvale",
    "category": "meal",
+   "city": "Eastvale",
    "cuisine": "American",
    "description": "Three handmade empanadas — grass-fed beef, cage-free chicken and veggie — served with housemade chimichurri sauce.",
    "hours": "Every day 2-5 PM PT",
+   "image": "img/bushfire-empanada.jpg",
    "kind": "local",
    "lat": 33.963,
    "lng": -117.564,
@@ -92,16 +98,17 @@
    "source": "Bushfire Kitchen — official happy-hour page · checked Dec 20, 2026",
    "tag": "Family restaurant group",
    "title": "Happy-hour empanada trio",
-   "image": "img/bushfire-empanada.jpg",
-   "city": "Eastvale"
+   "url": "https://www.bushfirekitchen.com/happyhour"
   },
   {
    "address": "14135 Limonite Ave, Suite 240, Eastvale, CA",
    "business": "Bushfire Kitchen · Eastvale",
    "category": "meal",
+   "city": "Eastvale",
    "cuisine": "American",
    "description": "Crispy fries tossed in housemade garlic butter with parmesan, chili flakes and parsley.",
    "hours": "Every day 2-5 PM PT",
+   "image": "img/bushfire-fries.jpg",
    "kind": "local",
    "lat": 33.963,
    "lng": -117.564,
@@ -111,16 +118,17 @@
    "source": "Bushfire Kitchen — official happy-hour page · checked Dec 20, 2026",
    "tag": "Family restaurant group",
    "title": "Garlic parmesan fries",
-   "image": "img/bushfire-fries.jpg",
-   "city": "Eastvale"
+   "url": "https://www.bushfirekitchen.com/happyhour"
   },
   {
    "address": "14135 Limonite Ave, Suite 240, Eastvale, CA",
    "business": "Bushfire Kitchen · Eastvale",
    "category": "meal",
+   "city": "Eastvale",
    "cuisine": "American",
    "description": "Crispy chicken strips served with your choice of two dipping sauces — peri peri, BBQ or Nashville hot.",
    "hours": "Every day 2-5 PM PT",
+   "image": "img/bushfire-strips.jpg",
    "kind": "local",
    "lat": 33.963,
    "lng": -117.564,
@@ -130,16 +138,17 @@
    "source": "Bushfire Kitchen — official happy-hour page · checked Dec 20, 2026",
    "tag": "Family restaurant group",
    "title": "Chicken strips",
-   "image": "img/bushfire-strips.jpg",
-   "city": "Eastvale"
+   "url": "https://www.bushfirekitchen.com/happyhour"
   },
   {
    "address": "14135 Limonite Ave, Suite 240, Eastvale, CA",
    "business": "Bushfire Kitchen · Eastvale",
    "category": "app_offer",
+   "city": "Eastvale",
    "cuisine": "American",
    "description": "Half off beer and wine during happy hour for Bushfire Rewards members. Join free in store or in the app.",
    "hours": "Every day 2-5 PM PT",
+   "image": "img/bushfire-beer-wine.jpg",
    "kind": "local",
    "lat": 33.963,
    "lng": -117.564,
@@ -149,16 +158,17 @@
    "source": "Bushfire Kitchen — official happy-hour page · checked Dec 20, 2026",
    "tag": "Family restaurant group",
    "title": "50% off beer & wine",
-   "image": "img/bushfire-beer-wine.jpg",
-   "city": "Eastvale"
+   "url": "https://www.bushfirekitchen.com/happyhour"
   },
   {
    "address": "6541 Hollywood Blvd, Hollywood, CA",
    "business": "Te'Kila Hollywood",
    "category": "happy_hour",
+   "city": "Hollywood",
    "cuisine": "Mexican",
    "description": "Three street tacos for $11 during happy hour — plus $11 nachos, $13 wings, $6 draft beer and a $9 Astral house margarita.",
    "hours": "Every day 3-7 PM PT",
+   "image": "img/tekila-tacos.jpg",
    "kind": "local",
    "lat": 34.098,
    "lng": -118.33,
@@ -168,16 +178,17 @@
    "source": "Happy Hour Finder — Hollywood · confirmed Dec 17, 2026",
    "tag": "Independent",
    "title": "Happy-hour street tacos · 3 for $11",
-   "image": "img/tekila-tacos.jpg",
-   "city": "Hollywood"
+   "url": "https://hh.happyla.app/?city=hollywood"
   },
   {
    "address": "6565 W Sunset Blvd, Hollywood, CA",
    "business": "IKI Ramen + Sushi Hollywood",
    "category": "happy_hour",
+   "city": "Hollywood",
    "cuisine": "Japanese",
    "description": "Handrolls and edamame or seaweed salad for $5, gyoza or takoyaki $6, two-piece tuna, salmon or yellowtail sushi $6, and $5 draft beer — dine-in only.",
    "hours": "Every day 2:30-5:30 PM PT",
+   "image": "img/iki-handrolls.jpg",
    "kind": "local",
    "lat": 34.098,
    "lng": -118.33,
@@ -187,16 +198,17 @@
    "source": "Happy Hour Finder — Hollywood · confirmed Dec 14, 2026",
    "tag": "Independent",
    "title": "Happy-hour handrolls · $5",
-   "image": "img/iki-handrolls.jpg",
-   "city": "Hollywood"
+   "url": "https://hh.happyla.app/?city=hollywood"
   },
   {
    "address": "5925 Franklin Ave, Hollywood, CA",
    "business": "Birds Hollywood",
    "category": "happy_hour",
+   "city": "Hollywood",
    "cuisine": "American",
    "description": "Rustic potato chips $4, Cajun or garlic-parmesan fries $5.50, eight wings $14.75 and $5 domestic drafts.",
    "hours": "Every day 2-6:30 PM PT",
+   "image": "img/birds-wings.jpg",
    "kind": "local",
    "lat": 34.098,
    "lng": -118.33,
@@ -206,16 +218,17 @@
    "source": "Happy Hour Finder — Hollywood · confirmed Dec 14, 2026",
    "tag": "Independent",
    "title": "Happy-hour bar bites from $4",
-   "image": "img/birds-wings.jpg",
-   "city": "Hollywood"
+   "url": "https://hh.happyla.app/?city=hollywood"
   },
   {
    "address": "6115 W Sunset Blvd, Ste 100, Hollywood, CA",
    "business": "La Nena Cantina",
    "category": "happy_hour",
+   "city": "Hollywood",
    "cuisine": "Mexican",
    "description": "Tacos $3.95-$6.95, $1.95 chips & salsa, $7.95 ceviche and $9.95 quesadillas with $5.95 beers during happy hour in the bar area.",
    "hours": "Every day 3-6 PM PT · bar area",
+   "image": "img/lanena-tacos.jpg",
    "kind": "local",
    "lat": 34.098,
    "lng": -118.33,
@@ -225,16 +238,17 @@
    "source": "Happy Hour Finder — Hollywood · confirmed Dec 15, 2026",
    "tag": "Independent",
    "title": "Happy-hour tacos from $3.95",
-   "image": "img/lanena-tacos.jpg",
-   "city": "Hollywood"
+   "url": "https://hh.happyla.app/?city=hollywood"
   },
   {
    "address": "2518 E Workman Ave, West Covina, CA",
    "business": "Stinkin Crawfish · West Covina",
    "category": "happy_hour",
+   "city": "West Covina",
    "cuisine": "Seafood",
    "description": "Fresh oysters for $1.50 each during happy hour — plus $2 off all beers and $2 off Signature Meals while it runs.",
    "hours": "Mon-Fri 3-6 PM PT",
+   "image": "img/stinkin-crawfish-oysters.jpg",
    "kind": "local",
    "lat": 34.068,
    "lng": -117.939,
@@ -244,16 +258,17 @@
    "source": "MealChase — Stinkin Crawfish · checked Dec 12, 2026 against the restaurant's own happy-hour page",
    "tag": "Independent",
    "title": "Happy-hour oysters · $1.50 each",
-   "image": "img/stinkin-crawfish-oysters.jpg",
-   "city": "West Covina"
+   "url": "http://www.stinkincrawfishwc.com/"
   },
   {
    "address": "3660 S Nogales St, Bldg. H, West Covina, CA",
    "business": "Pupusas de La Reina",
    "category": "happy_hour",
+   "city": "West Covina",
    "cuisine": "Salvadoran",
    "description": "Select handmade pupusas for $3.50 each (usually $5) during happy hour — in-store only.",
    "hours": "Tue-Thu 2-5 PM PT",
+   "image": "img/pupusas-de-la-reina.jpg",
    "kind": "local",
    "lat": 34.056,
    "lng": -117.918,
@@ -263,16 +278,17 @@
    "source": "MealChase — Pupusas de La Reina · checked Dec 12, 2026 against pupusasdelareina.com",
    "tag": "Independent",
    "title": "Pupusa happy hour · $3.50",
-   "image": "img/pupusas-de-la-reina.jpg",
-   "city": "West Covina"
+   "url": "https://pupusasdelareina.com/"
   },
   {
    "address": "1129 W West Covina Pkwy, West Covina, CA",
    "business": "Gaucho Grill Argentine Steakhouse",
    "category": "happy_hour",
+   "city": "West Covina",
    "cuisine": "Argentinian",
    "description": "Happy hour at this Argentine steakhouse — $3 truffle fries lead the happy-hour menu of discounted bites and drinks.",
    "hours": "Mon-Fri 3-5 PM PT",
+   "image": "img/gaucho-grill-fries.jpg",
    "kind": "local",
    "lat": 34.07,
    "lng": -117.965,
@@ -282,16 +298,17 @@
    "source": "See Ya There — West Covina happy hours · updated Dec 2026",
    "tag": "Independent",
    "title": "Happy-hour truffle fries · $3",
-   "image": "img/gaucho-grill-fries.jpg",
-   "city": "West Covina"
+   "url": "http://gauchogrill.com/"
   },
   {
    "address": "124 S. 6th St., Suite 100, Las Vegas, NV",
    "business": "Carson Kitchen",
    "category": "happy_hour",
+   "city": "Las Vegas",
    "cuisine": "American",
    "description": "Weekday happy hour in the bar area with $3 grilled oysters and Devil's Eggs, $5 gyro tacos, $6 tempura green beans, $5 select beers, $6 well drinks and $8 wines by the glass.",
    "hours": "Mon-Fri 3-5 PM · bar area only",
+   "image": "img/carson-kitchen-oysters.jpg",
    "kind": "local",
    "lat": 36.115,
    "lng": -115.155,
@@ -301,16 +318,17 @@
    "source": "Carson Kitchen | Las Vegas (official site) · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Grilled Oysters $3 each",
-   "image": "img/carson-kitchen-oysters.jpg",
-   "city": "Las Vegas"
+   "url": "https://www.carsonkitchen.com/"
   },
   {
    "address": "506 Fremont St, Las Vegas, NV",
    "business": "Park on Fremont",
    "category": "happy_hour",
+   "city": "Las Vegas",
    "cuisine": "American",
    "description": "Happy hour on the Fremont East patio with selected drafts for $5, well drinks and wine for $7, a selected cocktail of the day for $9, and discounted snacks and bar bites.",
    "hours": "Wed-Fri 5-7 PM; Sat-Sun 4-6 PM",
+   "image": "img/park-on-fremont.jpg",
    "kind": "local",
    "lat": 36.115,
    "lng": -115.155,
@@ -320,16 +338,17 @@
    "source": "Best Las Vegas Happy Hours - Vegas4Locals · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Select Drafts $5",
-   "image": "img/park-on-fremont.jpg",
-   "city": "Las Vegas"
+   "url": "http://www.parkonfremont.com/"
   },
   {
    "address": "4480 Spring Mountain Rd, Las Vegas, NV",
    "business": "Sparrow + Wolf",
    "category": "happy_hour",
+   "city": "Las Vegas",
    "cuisine": "American",
    "description": "Weekday happy hour with $6-9 small plates, half-price wine and $8 cocktails at this chef-driven Chinatown restaurant.",
    "hours": "Mon-Fri 5-6:30 PM",
+   "image": "img/sparrow-wolf.jpg",
    "kind": "local",
    "lat": 36.115,
    "lng": -115.155,
@@ -339,16 +358,17 @@
    "source": "Find Happy Hours Vegas · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "$8 Cocktails",
-   "image": "img/sparrow-wolf.jpg",
-   "city": "Las Vegas"
+   "url": "http://sparrowandwolflv.com/"
   },
   {
    "address": "620 E Flamingo Rd, Las Vegas, NV",
    "business": "Lotus of Siam",
    "category": "happy_hour",
+   "city": "Las Vegas",
    "cuisine": "Thai",
    "description": "Weekday bar-area happy hour with $7 small plates including crispy rice lettuce wraps, satay and steak tartare cups, plus $4 sake, $5 beer, $6 wine and $8 specialty cocktails.",
    "hours": "Mon-Fri 3-5 PM · bar area",
+   "image": "img/lotus-of-siam.jpg",
    "kind": "local",
    "lat": 36.115,
    "lng": -115.155,
@@ -358,16 +378,17 @@
    "source": "Las Vegas Advisor · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "$7 Small Plates",
-   "image": "img/lotus-of-siam.jpg",
-   "city": "Las Vegas"
+   "url": "http://www.lotusofsiamlv.com/"
   },
   {
    "address": "6111 S. Buffalo Drive, Suite 100, Las Vegas, NV",
    "business": "Basilico Ristorante Italiano",
    "category": "happy_hour",
+   "city": "Las Vegas",
    "cuisine": "Italian",
    "description": "Daily Social Hour with $10 food including spaghetti & meatballs, paccheri, flatbread, crispy truffle potatoes and spicy shrimp, plus $9 cocktails, $7 wines and $5 beers.",
    "hours": "Daily 4-6 PM",
+   "image": "img/basilico-spaghetti.jpg",
    "kind": "local",
    "lat": 36.115,
    "lng": -115.155,
@@ -377,16 +398,17 @@
    "source": "Basilico Ristorante Italiano (official site) · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Spaghetti & Meatballs $10",
-   "image": "img/basilico-spaghetti.jpg",
-   "city": "Las Vegas"
+   "url": "http://basilicolv.com/"
   },
   {
    "address": "1031 S Rampart Blvd, Las Vegas, NV",
    "business": "Honey Salt",
    "category": "happy_hour",
+   "city": "Las Vegas",
    "cuisine": "American",
    "description": "Weekday happy hour with $5 wine, $5 beer, $6 cocktails and $5-9 appetizers, including seasonal small plates like house-made hummus and crispy Brussels sprouts.",
    "hours": "Mon-Fri 3-6 PM",
+   "image": "img/honey-salt.jpg",
    "kind": "local",
    "lat": 36.115,
    "lng": -115.155,
@@ -395,17 +417,17 @@
    "priceNote": "before tax",
    "source": "Summerlin Happy Hours - Happy Hour Vegas · checked Dec 20, 2026",
    "tag": "Independent",
-   "title": "$5 Wine and Beer",
-   "image": "img/honey-salt.jpg",
-   "city": "Las Vegas"
+   "title": "$5 Wine and Beer"
   },
   {
    "address": "967 Hancock Rd #15, Bullhead City, AZ",
    "business": "Jimmy's Burgers",
    "category": "meal",
+   "city": "Bullhead City",
    "cuisine": "Mexican",
    "description": "A dozen crispy rolled tacos topped with lettuce, tomatoes, cheese, sour cream, and guacamole. Other daily specials include 3 Rolled Tacos with Rice & Beans for $7.75.",
    "hours": "Every day 7 AM until close",
+   "image": "img/jimmys-rolled-tacos.jpg",
    "kind": "local",
    "lat": 35.135,
    "lng": -114.568,
@@ -415,16 +437,17 @@
    "source": "Jimmy's Burgers - Daily Specials Menu · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Daily Special #8: 12 Rolled Tacos for $10.95",
-   "image": "img/jimmys-rolled-tacos.jpg",
-   "city": "Bullhead City"
+   "url": "https://jimmysburgersaz.com/"
   },
   {
    "address": "865 Hancock Rd, Bullhead City, AZ",
    "business": "El Pinche Juan",
    "category": "meal",
+   "city": "Bullhead City",
    "cuisine": "Mexican",
    "description": "Hard shell tacos for $1.99 each all day every Tuesday, with chicken, pork, shredded beef, or ground beef, topped with lettuce, tomato, and cheese.",
    "hours": "Tuesdays all day",
+   "image": "img/el-pinche-juan-tacos.jpg",
    "kind": "local",
    "lat": 35.135,
    "lng": -114.568,
@@ -434,16 +457,17 @@
    "source": "El Pinche Juan - FoodBevG (restaurant's Facebook posts) · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Taco Tuesday: Hard Shell Tacos for $1.99 each",
-   "image": "img/el-pinche-juan-tacos.jpg",
-   "city": "Bullhead City"
+   "url": "https://elpinchejuanaz.com/"
   },
   {
    "address": "1988 AZ-95 #6, Bullhead City, AZ",
    "business": "Happyplace Subs",
    "category": "meal",
+   "city": "Bullhead City",
    "cuisine": "Sandwiches",
    "description": "Weekday Specials feature a different panini each weekday for $11.99, including Monday's Az Club Panini with ham, turkey, bacon, pepper jack cheese, avocado, jalapeno peppers, tomato, and honey sriracha mayo.",
    "hours": "Mon-Fri 9:30 AM-3 PM",
+   "image": "img/happyplace-panini.jpg",
    "kind": "local",
    "lat": 35.135,
    "lng": -114.568,
@@ -452,17 +476,17 @@
    "priceNote": "before tax",
    "source": "Happyplace Subs Menu & Prices - SelbyMenu · checked Dec 20, 2026",
    "tag": "Independent",
-   "title": "Weekday Specials: Monday Az Club Panini for $11.99",
-   "image": "img/happyplace-panini.jpg",
-   "city": "Bullhead City"
+   "title": "Weekday Specials: Monday Az Club Panini for $11.99"
   },
   {
    "address": "2430 Highway 95, Bullhead City, AZ",
    "business": "Mohave Steakhouse",
    "category": "meal",
+   "city": "Bullhead City",
    "cuisine": "Steakhouse",
    "description": "Date Night Special with live music every Monday and Tuesday from 5 PM to 8 PM, featuring Dinner for Two for $50.",
    "hours": "Mon & Tue 5-8 PM",
+   "image": "img/mohave-steakhouse.jpg",
    "kind": "local",
    "lat": 35.135,
    "lng": -114.568,
@@ -472,8 +496,7 @@
    "source": "Mohave Steakhouse - Foodyas (restaurant's Facebook posts) · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Date Night Dinner for Two for $50",
-   "image": "img/mohave-steakhouse.jpg",
-   "city": "Bullhead City"
+   "url": "http://thekingofsteaks.com/"
   },
   {
    "address": "Participating locations · Nationwide",
@@ -482,8 +505,10 @@
    "cuisine": "Fast food",
    "description": "A McChicken sandwich, 4-piece Chicken McNuggets, small fries and a small soft drink for $5 on the McValue menu. The McDouble version is $6.",
    "hours": "",
+   "image": "img/mcdonalds-mcchicken.jpg",
    "kind": "franchise",
    "nearest": {
+    "91710": "12625 Central Ave, Chino, CA 91710",
     "91752": "8875 Limonite Ave, Jurupa Valley, CA"
    },
    "note": "McValue menu · no coupon needed.",
@@ -492,7 +517,7 @@
    "source": "McDonald's deals — McValue menu · checked Dec 20, 2026",
    "tag": "National chain",
    "title": "$5 McChicken Meal Deal",
-   "image": "img/mcdonalds-mcchicken.jpg"
+   "url": "https://www.mcdonalds.com/us/en-us/deals.html"
   },
   {
    "address": "Participating locations · Nationwide",
@@ -501,8 +526,10 @@
    "cuisine": "Fast food",
    "description": "Free medium fries once a week with any purchase of $1 or more in the McDonald's app, through December 31, 2026.",
    "hours": "Good through Dec 31, 2026",
+   "image": "img/mcdonalds-fries.jpg",
    "kind": "franchise",
    "nearest": {
+    "91710": "12625 Central Ave, Chino, CA 91710",
     "91752": "8875 Limonite Ave, Jurupa Valley, CA"
    },
    "note": "McDonald's app · MyMcDonald's Rewards.",
@@ -511,7 +538,7 @@
    "source": "McDonald's deals — app offers · checked Dec 20, 2026",
    "tag": "National chain",
    "title": "Free fries with $1+ in the app",
-   "image": "img/mcdonalds-fries.jpg"
+   "url": "https://www.mcdonalds.com/us/en-us/deals.html"
   },
   {
    "address": "Participating locations · Nationwide",
@@ -520,8 +547,10 @@
    "cuisine": "Fast food",
    "description": "Your choice of a Jr. Cheeseburger, Crispy Chicken Sandwich, Jr. Bacon Cheeseburger or Double Stack, plus 4-piece nuggets, Jr. fries and a small soft drink.",
    "hours": "",
+   "image": "img/wendys-biggie-bag.jpg",
    "kind": "franchise",
    "nearest": {
+    "91710": "15931 Pomona Rincon Road, Chino Hills, CA 91709",
     "91752": "6336 Mission Blvd, Jurupa Valley, CA"
    },
    "note": "Biggie Deals value menu · no coupon needed.",
@@ -530,7 +559,7 @@
    "source": "Wendy's — official Biggie Deals page · checked Dec 20, 2026",
    "tag": "National chain",
    "title": "$6 Biggie Bag",
-   "image": "img/wendys-biggie-bag.jpg"
+   "url": "https://www.wendys.com/mealdeals"
   },
   {
    "address": "Participating locations · Nationwide",
@@ -539,8 +568,10 @@
    "cuisine": "Fast food",
    "description": "Mix and match any two: a Crispy Chicken Sandwich, Jr. Cheeseburger, Jr. Bacon Cheeseburger, 4-piece nuggets or Jr. fries as your first pick, then nuggets, fries or a small drink.",
    "hours": "",
+   "image": "img/wendys-biggie-bites.jpg",
    "kind": "franchise",
    "nearest": {
+    "91710": "15931 Pomona Rincon Road, Chino Hills, CA 91709",
     "91752": "6336 Mission Blvd, Jurupa Valley, CA"
    },
    "note": "Biggie Deals value menu · no coupon needed.",
@@ -549,7 +580,7 @@
    "source": "Wendy's — official Biggie Deals page · checked Dec 20, 2026",
    "tag": "National chain",
    "title": "$4 Biggie Bites",
-   "image": "img/wendys-biggie-bites.jpg"
+   "url": "https://www.wendys.com/mealdeals"
   },
   {
    "address": "Participating locations · Nationwide",
@@ -558,8 +589,10 @@
    "cuisine": "Pizza",
    "description": "Choose any two or more items — medium 2-topping pizzas, pastas, sandwiches, breads, desserts and the new Domino personal pizza — for $6.99 each.",
    "hours": "",
+   "image": "img/dominos-pizza.jpg",
    "kind": "franchise",
    "nearest": {
+    "91710": "12154 Central Ave, Chino, CA 91710",
     "91752": "4955 Felspar Suite E, Jurupa Valley, CA"
    },
    "note": "Order on dominos.com or in the app · no code needed.",
@@ -568,7 +601,7 @@
    "source": "Domino's — official deals on dominos.com · checked Dec 20, 2026",
    "tag": "National chain",
    "title": "Mix & Match — $6.99 each",
-   "image": "img/dominos-pizza.jpg"
+   "url": "https://www.dominos.com/en/pages/order/coupon"
   },
   {
    "address": "Participating locations · Nationwide",
@@ -577,8 +610,10 @@
    "cuisine": "Pizza",
    "description": "Carry out a large 1-topping pizza on any crust, 8-piece wings or boneless chicken, or a 3-topping Domino personal pizza for $7.99 each, any day of the week.",
    "hours": "",
+   "image": "img/dominos-carryout.jpg",
    "kind": "franchise",
    "nearest": {
+    "91710": "12154 Central Ave, Chino, CA 91710",
     "91752": "4955 Felspar Suite E, Jurupa Valley, CA"
    },
    "note": "Order on dominos.com or in the app · no code needed.",
@@ -587,7 +622,7 @@
    "source": "Domino's — official deals on dominos.com · checked Dec 20, 2026",
    "tag": "National chain",
    "title": "Weeklong Carryout — $7.99 each",
-   "image": "img/dominos-carryout.jpg"
+   "url": "https://www.dominos.com/en/pages/order/coupon"
   },
   {
    "address": "Participating locations · Nationwide",
@@ -596,8 +631,10 @@
    "cuisine": "Mexican",
    "description": "A Beefy 5-Layer Burrito, a Crunchy Taco, Cinnamon Twists and a medium fountain drink in one box.",
    "hours": "",
+   "image": "img/tacobell-luxe-classic.jpg",
    "kind": "franchise",
    "nearest": {
+    "91710": "12382 Central Avenue, Chino, CA 91710",
     "91752": "7940 Limonite, Jurupa Valley, CA"
    },
    "note": "Luxe Cravings Boxes · no coupon needed.",
@@ -606,7 +643,7 @@
    "source": "Taco Bell deals — Luxe Cravings Boxes · checked Dec 17, 2026 against Taco Bell's official offers",
    "tag": "National chain",
    "title": "$5 Classic Luxe Cravings Box",
-   "image": "img/tacobell-luxe-classic.jpg"
+   "url": "https://www.tacobell.com/promotions/luxe-cravings-boxes"
   },
   {
    "address": "Participating locations · Nationwide",
@@ -615,8 +652,10 @@
    "cuisine": "Mexican",
    "description": "A Chicken Chalupa Supreme, a Beefy 5-Layer Burrito, a Crunchy Taco, Cinnamon Twists and a medium fountain drink.",
    "hours": "",
+   "image": "img/tacobell-luxe-supreme.jpg",
    "kind": "franchise",
    "nearest": {
+    "91710": "12382 Central Avenue, Chino, CA 91710",
     "91752": "7940 Limonite, Jurupa Valley, CA"
    },
    "note": "Luxe Cravings Boxes · no coupon needed.",
@@ -625,7 +664,7 @@
    "source": "Taco Bell deals — Luxe Cravings Boxes · checked Dec 17, 2026 against Taco Bell's official offers",
    "tag": "National chain",
    "title": "$7 Supreme Luxe Cravings Box",
-   "image": "img/tacobell-luxe-supreme.jpg"
+   "url": "https://www.tacobell.com/promotions/luxe-cravings-boxes"
   },
   {
    "address": "Participating locations · Nationwide",
@@ -634,8 +673,10 @@
    "cuisine": "Fast food",
    "description": "Pick any two from the Duo list — Whopper Jr., Original Chicken Sandwich, Bacon Cheeseburger, 8-piece Chicken Fries, medium fries or a medium soft drink. Any three make a $7 Trio.",
    "hours": "",
+   "image": "img/burgerking-duo.jpg",
    "kind": "franchise",
    "nearest": {
+    "91710": "5451 Philadelphia St, Chino, CA 91710",
     "91752": "6835 Valley Way, Riverside, CA"
    },
    "note": "Everyday value deal · no coupon needed.",
@@ -644,7 +685,7 @@
    "source": "Burger King deals — Duo & Trio · checked Dec 2026",
    "tag": "National chain",
    "title": "Duo — any 2 items for $5",
-   "image": "img/burgerking-duo.jpg"
+   "url": "https://www.bk.com/offers"
   },
   {
    "address": "10007 San Sevaine Way, Jurupa Valley, CA",
@@ -653,16 +694,20 @@
    "cuisine": "Fast food",
    "description": "A printable coupon for two original chili dogs and medium fries. Coupon good for up to two orders on the same visit.",
    "hours": "Good through Dec 29, 2026",
+   "image": "img/wiener-chili-dogs.jpg",
    "kind": "franchise",
    "lat": 33.99,
    "lng": -117.47,
+   "nearest": {
+    "91710": "4103 Riverside Dr, Chino, CA 91710"
+   },
    "note": "Must show coupon at time of purchase. Regional coupon — Eastvale/Jurupa Valley area.",
    "price": "$5",
    "priceNote": "before tax · cheese extra",
    "source": "Wienerschnitzel coupons — December sheet, offer #600 · checked Dec 20, 2026",
    "tag": "National chain",
    "title": "2 chili dogs + medium fries",
-   "image": "img/wiener-chili-dogs.jpg"
+   "url": "https://www.wienerschnitzel.com/coupons"
   },
   {
    "address": "10007 San Sevaine Way, Jurupa Valley, CA",
@@ -671,16 +716,20 @@
    "cuisine": "Fast food",
    "description": "A corn dog, small fries and a small soda with the original coupon from the December sheet.",
    "hours": "Good through Dec 29, 2026",
+   "image": "img/wiener-corn-dog.jpg",
    "kind": "franchise",
    "lat": 33.99,
    "lng": -117.47,
+   "nearest": {
+    "91710": "4103 Riverside Dr, Chino, CA 91710"
+   },
    "note": "Must show coupon at time of purchase. Regional coupon — Eastvale/Jurupa Valley area.",
    "price": "$5",
    "priceNote": "before tax",
    "source": "Wienerschnitzel coupons — December sheet, offer #251 · checked Dec 20, 2026",
    "tag": "National chain",
    "title": "Corn dog combo",
-   "image": "img/wiener-corn-dog.jpg"
+   "url": "https://www.wienerschnitzel.com/coupons"
   },
   {
    "address": "10007 San Sevaine Way, Jurupa Valley, CA",
@@ -689,16 +738,20 @@
    "cuisine": "Fast food",
    "description": "One chili dog on a warm pretzel bun with the original coupon — the lowest-priced coupon on the December sheet.",
    "hours": "Good through Dec 29, 2026",
+   "image": "img/wiener-pretzel-dog.jpg",
    "kind": "franchise",
    "lat": 33.99,
    "lng": -117.47,
+   "nearest": {
+    "91710": "4103 Riverside Dr, Chino, CA 91710"
+   },
    "note": "Must show coupon at time of purchase. Regional coupon — Eastvale/Jurupa Valley area.",
    "price": "$3",
    "priceNote": "before tax",
    "source": "Wienerschnitzel coupons — December sheet, offer #230 · checked Dec 20, 2026",
    "tag": "National chain",
    "title": "Pretzel bun chili dog",
-   "image": "img/wiener-pretzel-dog.jpg"
+   "url": "https://www.wienerschnitzel.com/coupons"
   },
   {
    "address": "10007 San Sevaine Way, Jurupa Valley, CA",
@@ -707,111 +760,120 @@
    "cuisine": "Fast food",
    "description": "Two original chili dogs plus classic chili cheese fries with the original coupon from the December sheet.",
    "hours": "Good through Dec 29, 2026",
+   "image": "img/wiener-chili-cheese.jpg",
    "kind": "franchise",
    "lat": 33.99,
    "lng": -117.47,
+   "nearest": {
+    "91710": "4103 Riverside Dr, Chino, CA 91710"
+   },
    "note": "Must show coupon at time of purchase. Regional coupon — Eastvale/Jurupa Valley area.",
    "price": "$6",
    "priceNote": "before tax",
    "source": "Wienerschnitzel coupons — December sheet, offer #541 · checked Dec 20, 2026",
    "tag": "National chain",
    "title": "2 chili dogs & chili cheese fries",
-   "image": "img/wiener-chili-cheese.jpg"
+   "url": "https://www.wienerschnitzel.com/coupons"
   },
   {
+   "address": "7041 Schaefer Ave, Chino, CA 91710",
    "business": "Casa Diaz Sabor a México",
-   "title": "Taco Tuesday — Street Taco Flight",
+   "category": "meal",
+   "city": "Chino",
+   "cuisine": "Mexican",
+   "description": "Four original street-style tacos with onion and cilantro — choice of carne asada, al pastor, carnitas, grilled chicken, chorizo or beef tinga. Fish Taco Duet $9 and Gourmet Taco Duo $11 on the same Tuesday menu.",
+   "hours": "Tuesdays, all day",
+   "image": "img/casadiaz-tacos.jpg",
+   "kind": "local",
+   "lat": 34.0325,
+   "lng": -117.6925,
+   "note": "From Casa Diaz's official Taco Tuesday menu.",
    "price": "$10.00",
    "priceNote": "Tuesdays, all day",
-   "description": "Four original street-style tacos with onion and cilantro — choice of carne asada, al pastor, carnitas, grilled chicken, chorizo or beef tinga. Fish Taco Duet $9 and Gourmet Taco Duo $11 on the same Tuesday menu.",
-   "address": "7041 Schaefer Ave, Chino, CA 91710",
-   "hours": "Tuesdays, all day",
-   "note": "From Casa Diaz's official Taco Tuesday menu.",
-   "cuisine": "Mexican",
-   "category": "meal",
-   "kind": "local",
-   "tag": "Independent",
    "source": "Casa Diaz — official Taco Tuesday menu (casadiazrestaurant.com) · checked Dec 21, 2026",
-   "lat": 34.0325,
-   "lng": -117.6925,
-   "city": "Chino",
-   "image": "img/casadiaz-tacos.jpg"
+   "tag": "Independent",
+   "title": "Taco Tuesday — Street Taco Flight",
+   "url": "https://casadiazrestaurant.com/menu/taco-tuesday"
   },
   {
+   "address": "7041 Schaefer Ave, Chino, CA 91710",
    "business": "Casa Diaz Sabor a México",
-   "title": "Happy hour — $3 off drinks",
+   "category": "happy_hour",
+   "city": "Chino",
+   "cuisine": "Mexican",
+   "description": "$3 off margaritas, draft beer, wine by the glass and tequila shots. Plus Thirsty Thursday $9 Classic Lime margaritas all day and Wine Wednesday $3 off wine by the glass.",
+   "hours": "Mon-Fri 2-6 PM; Fri & Sat 8-11 PM; Sun 6-9 PM",
+   "image": "img/casadiaz-margaritas.jpg",
+   "kind": "local",
+   "lat": 34.0325,
+   "lng": -117.6925,
+   "note": "From Casa Diaz's official specials page.",
    "price": "$3 off",
    "priceNote": "margaritas, draft beer, wine & tequila shots",
-   "description": "$3 off margaritas, draft beer, wine by the glass and tequila shots. Plus Thirsty Thursday $9 Classic Lime margaritas all day and Wine Wednesday $3 off wine by the glass.",
-   "address": "7041 Schaefer Ave, Chino, CA 91710",
-   "hours": "Mon-Fri 2-6 PM; Fri & Sat 8-11 PM; Sun 6-9 PM",
-   "note": "From Casa Diaz's official specials page.",
-   "cuisine": "Mexican",
-   "category": "happy_hour",
-   "kind": "local",
-   "tag": "Independent",
    "source": "Casa Diaz — official specials page (casadiazrestaurant.com) · checked Dec 21, 2026",
-   "lat": 34.0325,
-   "lng": -117.6925,
-   "city": "Chino",
-   "image": "img/casadiaz-margaritas.jpg"
+   "tag": "Independent",
+   "title": "Happy hour — $3 off drinks",
+   "url": "https://casadiazrestaurant.com/drinks/happy-hour"
   },
   {
-   "business": "Tahoe Joe's · Chino",
-   "title": "Happy-hour Jackpot Nachos",
-   "price": "$7",
-   "priceNote": "happy-hour food $7-$9 · bar or patio only",
-   "description": "Jackpot Nachos, onion straws and loaded cabin fries are $7 at happy hour; fish tacos, railroad camp shrimp and spinach & artichoke dip $8; steak sliders, calamari and cheeseburger & fries $9. Drinks from $5.",
    "address": "3968 Grand Ave, Chino, CA 91710",
-   "hours": "Mon-Fri 2-6 PM; Sat & Sun 11 AM-close",
-   "note": "Bar or patio only. Happy-hour menu checked against Tahoe Joe's official site.",
-   "cuisine": "American",
+   "business": "Tahoe Joe's · Chino",
    "category": "happy_hour",
+   "city": "Chino",
+   "cuisine": "American",
+   "description": "Jackpot Nachos, onion straws and loaded cabin fries are $7 at happy hour; fish tacos, railroad camp shrimp and spinach & artichoke dip $8; steak sliders, calamari and cheeseburger & fries $9. Drinks from $5.",
+   "hours": "Mon-Fri 2-6 PM; Sat & Sun 11 AM-close",
+   "image": "img/tahoejoes-nachos.jpg",
    "kind": "local",
-   "tag": "Regional steakhouse group",
-   "source": "Tahoe Joe's — official happy-hour menu (tahoejoes.com) · checked Dec 21, 2026",
    "lat": 34.0327,
    "lng": -117.6885,
-   "city": "Chino",
-   "image": "img/tahoejoes-nachos.jpg"
+   "note": "Bar or patio only. Happy-hour menu checked against Tahoe Joe's official site.",
+   "price": "$7",
+   "priceNote": "happy-hour food $7-$9 · bar or patio only",
+   "source": "Tahoe Joe's — official happy-hour menu (tahoejoes.com) · checked Dec 21, 2026",
+   "tag": "Regional steakhouse group",
+   "title": "Happy-hour Jackpot Nachos",
+   "url": "https://www.tahoejoes.com/"
   },
   {
-   "business": "Islands Restaurant · Chino",
-   "title": "Happy-hour bites & drinks $3-$10",
-   "price": "$3-$10",
-   "priceNote": "throughout the whole restaurant",
-   "description": "Happy-hour eats include Beachside Sliders, street tacos, cheddar fries, onion rings, boneless wings & fries, quesadilla and Islands Nachitos — bites and drinks priced $3 to $10. Expanded football-season hours: all day Sunday, Mon & Thu 3 PM-close.",
    "address": "3962 Grand Ave, Chino, CA 91710",
-   "hours": "Sun all day; Mon & Thu 3 PM-close; Tue/Wed/Fri/Sat 3-6:30 PM",
-   "note": "From Islands' official happy-hour page.",
-   "cuisine": "American",
+   "business": "Islands Restaurant · Chino",
    "category": "happy_hour",
+   "city": "Chino",
+   "cuisine": "American",
+   "description": "Happy-hour eats include Beachside Sliders, street tacos, cheddar fries, onion rings, boneless wings & fries, quesadilla and Islands Nachitos — bites and drinks priced $3 to $10. Expanded football-season hours: all day Sunday, Mon & Thu 3 PM-close.",
+   "hours": "Sun all day; Mon & Thu 3 PM-close; Tue/Wed/Fri/Sat 3-6:30 PM",
+   "image": "img/islands-burger.jpg",
    "kind": "local",
-   "tag": "Regional restaurant group",
-   "source": "Islands Restaurants — official happy-hour page (islandsrestaurants.com) · checked Dec 21, 2026",
    "lat": 34.0324,
    "lng": -117.6893,
-   "city": "Chino",
-   "image": "img/islands-burger.jpg"
+   "note": "From Islands' official happy-hour page.",
+   "price": "$3-$10",
+   "priceNote": "throughout the whole restaurant",
+   "source": "Islands Restaurants — official happy-hour page (islandsrestaurants.com) · checked Dec 21, 2026",
+   "tag": "Regional restaurant group",
+   "title": "Happy-hour bites & drinks $3-$10",
+   "url": "https://www.islandsrestaurants.com/menu/happy-hour"
   },
   {
-   "business": "Owen's Bistro",
-   "title": "Social Hour — $10 bites, $4 off cocktails",
-   "price": "$10",
-   "priceNote": "bites $10 & $14 · bar and lounge only",
-   "description": "Social Hour bites at $10 (Caesar salad, artichoke arancini, crab deviled eggs, pork meatballs, BBQ chicken sliders and more) and $14 (sticky pork belly bites, crispy shrimp, short rib fries), plus $4 off cocktails and $2 off select beer and wine.",
    "address": "5210 D Street, Chino, CA 91710",
-   "hours": "Wed-Sat 8 PM-close",
-   "note": "Bar and lounge only. No photo on this card — Owen's official site serves no usable food photo, and we don't use stock photos.",
-   "cuisine": "American",
+   "business": "Owen's Bistro",
    "category": "happy_hour",
+   "city": "Chino",
+   "cuisine": "American",
+   "description": "Social Hour bites at $10 (Caesar salad, artichoke arancini, crab deviled eggs, pork meatballs, BBQ chicken sliders and more) and $14 (sticky pork belly bites, crispy shrimp, short rib fries), plus $4 off cocktails and $2 off select beer and wine.",
+   "hours": "Wed-Sat 8 PM-close",
+   "image": null,
    "kind": "local",
-   "tag": "Independent",
-   "source": "Owen's Bistro — official Social Hour page (owensbistro.com) · checked Dec 21, 2026",
    "lat": 34.0138,
    "lng": -117.6914,
-   "city": "Chino",
-   "image": null
+   "note": "Bar and lounge only. No photo on this card — Owen's official site serves no usable food photo, and we don't use stock photos.",
+   "price": "$10",
+   "priceNote": "bites $10 & $14 · bar and lounge only",
+   "source": "Owen's Bistro — official Social Hour page (owensbistro.com) · checked Dec 21, 2026",
+   "tag": "Independent",
+   "title": "Social Hour — $10 bites, $4 off cocktails",
+   "url": "https://www.owensbistro.com/"
   }
  ],
  "note": "Seeded Dec 20, 2026 from the live Eat Local catalog (source-checked Dec 20, 2026). Local deals carry approximate city-center coordinates for distance estimates. National chain offers show a verified nearest address only where one is on file (Jurupa Valley / Eastvale area ZIPs); everywhere else they read 'Participating locations - Nationwide'.",
@@ -830,6 +892,11 @@
    "label": "Hollywood, CA",
    "lat": 34.098,
    "lng": -118.33
+  },
+  "91710": {
+   "label": "Chino, CA",
+   "lat": 34.0125,
+   "lng": -117.6844
   },
   "91752": {
    "label": "Mira Loma, CA",
@@ -865,11 +932,6 @@
    "label": "Eastvale, CA",
    "lat": 33.963,
    "lng": -117.564
-  },
-  "91710": {
-   "label": "Chino, CA",
-   "lat": 34.0125,
-   "lng": -117.6844
   }
  }
 }
