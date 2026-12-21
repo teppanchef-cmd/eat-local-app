@@ -1,0 +1,6 @@
+{
+  "note": "Checked-in mirror of the coverage research queue. Live requests land in $DATA_DIR/coverage-requests.jsonl on the server (owner view: /admin/coverage). Sync new ZIPs here when working the queue.",
+  "queue": [
+    {"zip": "91710", "city": "Chino", "state": "CA", "status": "done", "requested": "2026-12-21", "completed": "2026-12-21", "deals_added": 5, "businesses": ["Casa Diaz Sabor a México", "Tahoe Joe's · Chino", "Islands Restaurant · Chino", "Owen's Bistro"]}
+  ]
+}
