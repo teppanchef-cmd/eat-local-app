@@ -33,6 +33,20 @@ MIME = {".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "applica
         ".png": "image/png", ".svg": "image/svg+xml", ".ico": "image/x-icon"}
 
 
+_ZIPS = None
+
+
+def _load_zips():
+    global _ZIPS
+    if _ZIPS is None:
+        try:
+            with open(os.path.join(BASE, "zips.json"), encoding="utf-8") as f:
+                _ZIPS = json.load(f)
+        except Exception:
+            _ZIPS = {}
+    return _ZIPS
+
+
 def now_iso():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
@@ -117,6 +131,14 @@ class Handler(BaseHTTPRequestHandler):
             return self._json(200, {"googleEnabled": bool(GOOGLE_CLIENT_ID)})
         if path == "/api/signup-status":
             return self._json(200, {"ok": True})
+        if path == "/api/zip":
+            zc = (qs.get("zip") or [""])[0].strip()
+            zips = _load_zips()
+            row = zips.get(zc)
+            if not row:
+                return self._json(404, {"found": False, "zip": zc})
+            return self._json(200, {"found": True, "zip": zc, "lat": row[0], "lng": row[1],
+                                    "city": row[2], "state": row[3]})
         if path == "/auth/google":
             return self.google_start()
         if path == "/auth/google/callback":
