@@ -5,32 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eat Local — Eat local. Spend wisely.</title>
 <meta name="description" content="Local restaurant deals and chain offers near your ZIP. Eat local. Spend wisely.">
-<meta name="theme-color" content="#b3392e">
+<meta name="theme-color" content="#faf7f2">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+<div class="topbar">
+  <span class="states">🇺🇸 Now in all 50 states</span>
+  <a class="join-pill" href="#signupCard">✉ Join with email</a>
+</div>
+
 <header class="hero">
-  <div class="logo">🍣 Eat Local</div>
-  <h1>Eat local. Spend wisely.</h1>
-  <p class="tag">Real deals from local spots near you — plus the best chain offers. Two-thirds local, one-third franchise.</p>
-  <form id="searchForm" class="search">
-    <input id="zipInput" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="Enter ZIP code" aria-label="ZIP code">
-    <button type="submit">Find deals</button>
-  </form>
-  <div id="areaLabel" class="area"></div>
+  <div class="hero-main">
+    <div class="hero-copy">
+      <div class="logo">🍣 Eat Local</div>
+      <h1>Eat local.<br><span class="accent">Spend wisely.</span></h1>
+      <p class="tag">Real deals from local spots near you — plus the best chain offers. Two-thirds local, one-third franchise.</p>
+      <form id="searchForm" class="search">
+        <input id="zipInput" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="Enter ZIP code" aria-label="ZIP code">
+        <select id="cuisineFilter" aria-label="Cuisine">
+          <option value="">All cuisines</option>
+        </select>
+        <select id="radiusFilter" aria-label="Distance">
+          <option value="5" selected>Within 5 mi</option>
+          <option value="10">Within 10 mi</option>
+          <option value="25">Within 25 mi</option>
+          <option value="9999">Any distance</option>
+        </select>
+        <button type="submit">Find deals</button>
+      </form>
+      <button id="locateBtn" class="locate" type="button">📍 Use my location</button>
+      <div id="areaLabel" class="area"></div>
+      <div class="trust">
+        <span>✓ Official restaurant sources</span>
+        <span>🎟 View &amp; download real coupons</span>
+        <span>📍 Your ZIP. Your radius.</span>
+      </div>
+    </div>
+    <a class="featured" href="https://www.instagram.com/toro_sushi_teppanyaki/" target="_blank" rel="noopener">
+      <img class="featured-img" src="/img/toro-featured.jpg" alt="Toro Sushi by Jono's — open Christmas Day, holiday party platters">
+      <div class="featured-body">
+        <div class="featured-tag">Featured · Toro Sushi by Jono's · Eastvale</div>
+        <h2>Holiday party platters</h2>
+        <p>Toro is OPEN Christmas Day — Friday, December 25 · 11:30 AM – 9:00 PM, regular dinner menu served all day. Pre-order a party platter and let Toro handle the feast.</p>
+        <span class="featured-link">▶ Watch on Instagram</span>
+      </div>
+    </a>
+  </div>
+</header>
+
+<main>
+  <section id="comingSoon" class="card notice" hidden>
+    <h2>Scanning your area now</h2>
+    <p>We don't have 3 verified local deals for this ZIP yet — no made-up specials here. This ZIP was just added to our research queue: real local deals for this area are being researched and verified, so check back shortly. Deals from nearby cities may still show below, and the nationwide chain offers already apply:</p>
+    <p id="scanStatus" class="scan-status"></p>
+  </section>
+
+  <h2 class="section-title">Explore your neighborhood</h2>
   <div class="filters">
-    <select id="cuisineFilter" aria-label="Cuisine">
-      <option value="">All cuisines</option>
-    </select>
-    <select id="radiusFilter" aria-label="Distance">
-      <option value="5">Within 5 mi</option>
-      <option value="10" selected>Within 10 mi</option>
-      <option value="25">Within 25 mi</option>
-      <option value="9999">Any distance</option>
-    </select>
     <select id="catFilter" aria-label="Type">
       <option value="">All deals</option>
       <option value="happy_hour">Happy hour</option>
@@ -39,25 +73,6 @@
       <option value="app_offer">App offers</option>
     </select>
   </div>
-</header>
-
-<main>
-  <a class="card featured" href="https://www.instagram.com/toro_sushi_teppanyaki/" target="_blank" rel="noopener">
-    <img class="featured-img" src="/img/toro-featured.jpg" alt="Toro Sushi by Jono's — open Christmas Day, holiday party platters">
-    <div class="featured-body">
-      <div class="featured-tag">Featured · Toro Sushi by Jono's · Eastvale</div>
-      <h2>Holiday party platters — pre-order yours</h2>
-      <p>Toro is OPEN Christmas Day — Friday, December 25 · 11:30 AM – 9:00 PM, regular dinner menu served all day. Hosting at home? Pre-order a party platter and let Toro handle the feast.</p>
-      <span class="featured-link">See Toro on Instagram →</span>
-    </div>
-  </a>
-
-  <section id="comingSoon" class="card notice" hidden>
-    <h2>Local deals are coming to your area</h2>
-    <p>We don't have verified local deals for this ZIP yet — no made-up specials here. Join the list below and we'll email you when local deals launch near you. The nationwide chain offers still apply:</p>
-  </section>
-
-  <h2 class="section-title" id="localTitle">Local deals</h2>
   <div id="localDeals" class="list"></div>
 
   <h2 class="section-title">Chain offers near you</h2>
@@ -75,7 +90,7 @@
       <input id="suEmail" type="email" required placeholder="Email address" aria-label="Email address">
       <input id="suName" type="text" placeholder="Name (optional)" aria-label="Name">
       <input id="suZip" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="Home ZIP (optional)" aria-label="Home ZIP">
-      <button type="submit">Join the list</button>
+      <button type="submit">Join with email</button>
     </form>
     <div id="signupMsg" class="msg" role="status"></div>
   </section>

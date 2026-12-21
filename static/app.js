@@ -38,6 +38,35 @@ function card(d, dist) {
   </article>`;
 }
 
+// City-area aliases for the coverage rule: a deal counts toward a ZIP's
+// coverage when its business city is the searched city (or a paired
+// twin-city area the ZIP actually belongs to).
+const AREA_ALIASES = {
+  "Chino": ["Chino", "Chino Hills"], "Chino Hills": ["Chino Hills", "Chino"],
+  // Mira Loma is a Jurupa Valley neighborhood; Eastvale/Norco are its
+  // immediate restaurant area (Toro is ~2.5 mi from the 91752 center).
+  "Mira Loma": ["Mira Loma", "Eastvale", "Norco", "Jurupa Valley"],
+  "Eastvale": ["Eastvale", "Mira Loma", "Norco", "Jurupa Valley"],
+  "Norco": ["Norco", "Eastvale", "Mira Loma", "Jurupa Valley"],
+  "Jurupa Valley": ["Jurupa Valley", "Mira Loma", "Eastvale", "Norco"],
+  // Hollywood is a neighborhood of Los Angeles.
+  "Los Angeles": ["Los Angeles", "Hollywood"], "Hollywood": ["Hollywood", "Los Angeles"]
+};
+
+// One coverage request per ZIP per session — the server dedupes the rest.
+const coverageRequested = new Set();
+function requestCoverage(zip) {
+  if (!zip || coverageRequested.has(zip)) return;
+  coverageRequested.add(zip);
+  fetch("/api/request-coverage", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ zip })
+  }).then(r => r.json()).then(j => {
+    const el = document.getElementById("scanStatus");
+    if (el && j && j.ok) el.textContent = "✓ " + zip + " is in the research queue — deals for this area are being researched and verified. Check back shortly; the chain offers below already apply near you.";
+  }).catch(() => { /* panel already explains the scan state */ });
+}
+
 // nearest addresses on file are keyed by a coverage ZIP; show one only when
 // the searched ZIP is that exact ZIP (the address was verified for it).
 let currentZip = "";
@@ -81,12 +110,20 @@ function render() {
   document.getElementById("chainDeals").innerHTML =
     chains.length ? chains.map(x => card(x.d, x.dist)).join("") :
     `<div class="card muted">No chain offers match these filters.</div>`;
-  const hasLocalCoverage = !!center && DATA.deals.some(d => d.kind === "local" && d.lat != null &&
-    haversine(center.lat, center.lng, d.lat, d.lng) <= 15);
+  // Coverage rule (fixed Dec 21, 2026): a ZIP is covered ONLY when at least 3
+  // verified local deals sit within 10 mi AND their businesses are in the
+  // searched ZIP's own city area. Nearby deals from other cities may still
+  // list below, but they never count as this ZIP's coverage.
+  const areaCities = center ? [center.city, ...(AREA_ALIASES[center.city] || [])].filter(Boolean) : [];
+  const areaDeals = center ? DATA.deals.filter(d => d.kind === "local" && d.lat != null &&
+    haversine(center.lat, center.lng, d.lat, d.lng) <= 10 &&
+    (!areaCities.length || areaCities.includes(d.city || ""))) : [];
+  const hasLocalCoverage = areaDeals.length >= 3;
   const cs = document.getElementById("comingSoon");
-  cs.hidden = hasLocalCoverage;
+  cs.hidden = hasLocalCoverage || !center;
   if (!hasLocalCoverage && center) {
-    cs.querySelector("h2").textContent = "Local deals are coming to " + center.label;
+    cs.querySelector("h2").textContent = "Scanning " + center.label + " now";
+    requestCoverage(currentZip);
   }
   if (center) document.getElementById("areaLabel").textContent = "Showing deals near " + center.label;
 }
@@ -117,7 +154,7 @@ async function setZip(zip, doRender = true) {
   currentZip = zip;
   const c = (DATA.zipCenters || {})[zip];
   if (c) {
-    center = { lat: c.lat, lng: c.lng, label: c.label + " " + zip };
+    center = { lat: c.lat, lng: c.lng, label: c.label + " " + zip, city: (c.label || "").split(",")[0].trim(), state: (c.label || "").split(",")[1]?.trim() || "" };
   } else {
     // Resolve ANY US ZIP against the full server-side ZIP database.
     center = null;
@@ -125,7 +162,7 @@ async function setZip(zip, doRender = true) {
       const r = await fetch("/api/zip?zip=" + encodeURIComponent(zip));
       if (r.ok) {
         const j = await r.json();
-        if (j.found) center = { lat: j.lat, lng: j.lng, label: j.city + ", " + j.state + " " + zip };
+        if (j.found) center = { lat: j.lat, lng: j.lng, label: j.city + ", " + j.state + " " + zip, city: j.city, state: j.state };
       }
     } catch { /* offline: center stays null, locals stay hidden */ }
     if (!center) {
@@ -137,6 +174,22 @@ async function setZip(zip, doRender = true) {
   }
   if (doRender) render();
 }
+
+document.getElementById("locateBtn").addEventListener("click", () => {
+  const label = document.getElementById("areaLabel");
+  if (!navigator.geolocation) { label.textContent = "Location isn't available on this device — type your ZIP instead."; return; }
+  label.textContent = "Finding your location…";
+  navigator.geolocation.getCurrentPosition(async pos => {
+    try {
+      const r = await fetch("/api/nearest-zip?lat=" + pos.coords.latitude + "&lng=" + pos.coords.longitude);
+      const j = await r.json();
+      if (j.found) {
+        document.getElementById("zipInput").value = j.zip;
+        await setZip(j.zip);
+      } else label.textContent = "Couldn't match your location to a ZIP — type it instead.";
+    } catch { label.textContent = "Couldn't match your location to a ZIP — type it instead."; }
+  }, () => { label.textContent = "Location permission wasn't given — type your ZIP instead."; });
+});
 
 document.getElementById("searchForm").addEventListener("submit", async e => {
   e.preventDefault();
