@@ -20,7 +20,12 @@ function card(d, dist) {
     const nearZip = nearestZipFor(d);
     if (nearZip) addr = "Nearest: " + d.nearest[nearZip];
   }
-  return `<article class="card deal">
+  const photo = d.image ? `<img class="photo" src="/${esc(d.image)}" alt="${esc(d.business)} — ${esc(d.title)}" loading="lazy">` : "";
+  const photocap = d.image ? `<div class="photocap">Photo of the items in this offer.</div>` : "";
+  return `<article class="card deal${d.image ? " has-photo" : ""}">
+    ${photo}
+    <div class="card-body">
+    ${photocap}
     <div class="row"><strong>${esc(d.business)}</strong>${price}</div>
     <div class="title">${esc(d.title)}</div>
     ${d.priceNote ? `<div class="muted">${esc(d.priceNote)}</div>` : ""}
@@ -29,6 +34,7 @@ function card(d, dist) {
     ${d.hours ? `<div class="muted">🕐 ${esc(d.hours)}</div>` : ""}
     ${d.note ? `<div class="muted">${esc(d.note)}</div>` : ""}
     <div class="src">${esc(d.tag || "")} · Source: ${esc(d.source || "")}</div>
+    </div>
   </article>`;
 }
 

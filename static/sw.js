@@ -1,4 +1,4 @@
-const CACHE = "eat-local-v2";
+const CACHE = "eat-local-v3";
 const SHELL = ["/", "/index.html", "/styles.css", "/app.js", "/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/icon-512.png", "/apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
