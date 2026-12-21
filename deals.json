@@ -16,7 +16,8 @@
    "source": "Toro Sushi by Jono's · @toro_sushi_teppanyaki · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Happy-hour appetizers",
-   "image": "img/toro-spread.jpg"
+   "image": "img/toro-appetizers.jpg",
+   "city": "Eastvale"
   },
   {
    "address": "12394 Limonite Ave #110, Eastvale, CA",
@@ -34,7 +35,8 @@
    "source": "Toro Sushi by Jono's · @toro_sushi_teppanyaki · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Toro roll · 5 pieces",
-   "image": "img/toro-spread.jpg"
+   "image": "img/toro-roll.jpg",
+   "city": "Eastvale"
   },
   {
    "address": "1161 Hidden Valley Pkwy #107, Norco, CA",
@@ -52,7 +54,8 @@
    "source": "Jono's Japanese Restaurant · @jonosjapanese · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Happy hour at Jono's Norco",
-   "image": "img/toro-holiday.jpg"
+   "image": "img/jonos-norco.jpg",
+   "city": "Norco"
   },
   {
    "address": "14135 Limonite Ave, Suite 240, Eastvale, CA",
@@ -70,7 +73,8 @@
    "source": "Bushfire Kitchen — official happy-hour page · checked Dec 20, 2026",
    "tag": "Family restaurant group",
    "title": "Happy-hour chicken quesadilla",
-   "image": "img/bushfire-quesadilla.jpg"
+   "image": "img/bushfire-quesadilla.jpg",
+   "city": "Eastvale"
   },
   {
    "address": "14135 Limonite Ave, Suite 240, Eastvale, CA",
@@ -88,7 +92,8 @@
    "source": "Bushfire Kitchen — official happy-hour page · checked Dec 20, 2026",
    "tag": "Family restaurant group",
    "title": "Happy-hour empanada trio",
-   "image": "img/bushfire-empanada.jpg"
+   "image": "img/bushfire-empanada.jpg",
+   "city": "Eastvale"
   },
   {
    "address": "14135 Limonite Ave, Suite 240, Eastvale, CA",
@@ -106,7 +111,8 @@
    "source": "Bushfire Kitchen — official happy-hour page · checked Dec 20, 2026",
    "tag": "Family restaurant group",
    "title": "Garlic parmesan fries",
-   "image": "img/bushfire-fries.jpg"
+   "image": "img/bushfire-fries.jpg",
+   "city": "Eastvale"
   },
   {
    "address": "14135 Limonite Ave, Suite 240, Eastvale, CA",
@@ -124,7 +130,8 @@
    "source": "Bushfire Kitchen — official happy-hour page · checked Dec 20, 2026",
    "tag": "Family restaurant group",
    "title": "Chicken strips",
-   "image": "img/bushfire-strips.jpg"
+   "image": "img/bushfire-strips.jpg",
+   "city": "Eastvale"
   },
   {
    "address": "14135 Limonite Ave, Suite 240, Eastvale, CA",
@@ -142,7 +149,8 @@
    "source": "Bushfire Kitchen — official happy-hour page · checked Dec 20, 2026",
    "tag": "Family restaurant group",
    "title": "50% off beer & wine",
-   "image": "img/bushfire-beer-wine.jpg"
+   "image": "img/bushfire-beer-wine.jpg",
+   "city": "Eastvale"
   },
   {
    "address": "6541 Hollywood Blvd, Hollywood, CA",
@@ -160,7 +168,8 @@
    "source": "Happy Hour Finder — Hollywood · confirmed Dec 17, 2026",
    "tag": "Independent",
    "title": "Happy-hour street tacos · 3 for $11",
-   "image": "img/tekila-tacos.jpg"
+   "image": "img/tekila-tacos.jpg",
+   "city": "Hollywood"
   },
   {
    "address": "6565 W Sunset Blvd, Hollywood, CA",
@@ -178,7 +187,8 @@
    "source": "Happy Hour Finder — Hollywood · confirmed Dec 14, 2026",
    "tag": "Independent",
    "title": "Happy-hour handrolls · $5",
-   "image": "img/iki-handrolls.jpg"
+   "image": "img/iki-handrolls.jpg",
+   "city": "Hollywood"
   },
   {
    "address": "5925 Franklin Ave, Hollywood, CA",
@@ -196,7 +206,8 @@
    "source": "Happy Hour Finder — Hollywood · confirmed Dec 14, 2026",
    "tag": "Independent",
    "title": "Happy-hour bar bites from $4",
-   "image": "img/birds-wings.jpg"
+   "image": "img/birds-wings.jpg",
+   "city": "Hollywood"
   },
   {
    "address": "6115 W Sunset Blvd, Ste 100, Hollywood, CA",
@@ -214,7 +225,8 @@
    "source": "Happy Hour Finder — Hollywood · confirmed Dec 15, 2026",
    "tag": "Independent",
    "title": "Happy-hour tacos from $3.95",
-   "image": "img/lanena-tacos.jpg"
+   "image": "img/lanena-tacos.jpg",
+   "city": "Hollywood"
   },
   {
    "address": "2518 E Workman Ave, West Covina, CA",
@@ -232,7 +244,8 @@
    "source": "MealChase — Stinkin Crawfish · checked Dec 12, 2026 against the restaurant's own happy-hour page",
    "tag": "Independent",
    "title": "Happy-hour oysters · $1.50 each",
-   "image": "img/stinkin-crawfish-oysters.jpg"
+   "image": "img/stinkin-crawfish-oysters.jpg",
+   "city": "West Covina"
   },
   {
    "address": "3660 S Nogales St, Bldg. H, West Covina, CA",
@@ -250,7 +263,8 @@
    "source": "MealChase — Pupusas de La Reina · checked Dec 12, 2026 against pupusasdelareina.com",
    "tag": "Independent",
    "title": "Pupusa happy hour · $3.50",
-   "image": "img/pupusas-de-la-reina.jpg"
+   "image": "img/pupusas-de-la-reina.jpg",
+   "city": "West Covina"
   },
   {
    "address": "1129 W West Covina Pkwy, West Covina, CA",
@@ -268,7 +282,8 @@
    "source": "See Ya There — West Covina happy hours · updated Dec 2026",
    "tag": "Independent",
    "title": "Happy-hour truffle fries · $3",
-   "image": "img/gaucho-grill-fries.jpg"
+   "image": "img/gaucho-grill-fries.jpg",
+   "city": "West Covina"
   },
   {
    "address": "124 S. 6th St., Suite 100, Las Vegas, NV",
@@ -286,7 +301,8 @@
    "source": "Carson Kitchen | Las Vegas (official site) · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Grilled Oysters $3 each",
-   "image": "img/carson-kitchen-oysters.jpg"
+   "image": "img/carson-kitchen-oysters.jpg",
+   "city": "Las Vegas"
   },
   {
    "address": "506 Fremont St, Las Vegas, NV",
@@ -304,7 +320,8 @@
    "source": "Best Las Vegas Happy Hours - Vegas4Locals · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Select Drafts $5",
-   "image": "img/park-on-fremont.jpg"
+   "image": "img/park-on-fremont.jpg",
+   "city": "Las Vegas"
   },
   {
    "address": "4480 Spring Mountain Rd, Las Vegas, NV",
@@ -322,7 +339,8 @@
    "source": "Find Happy Hours Vegas · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "$8 Cocktails",
-   "image": "img/sparrow-wolf.jpg"
+   "image": "img/sparrow-wolf.jpg",
+   "city": "Las Vegas"
   },
   {
    "address": "620 E Flamingo Rd, Las Vegas, NV",
@@ -340,7 +358,8 @@
    "source": "Las Vegas Advisor · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "$7 Small Plates",
-   "image": "img/lotus-of-siam.jpg"
+   "image": "img/lotus-of-siam.jpg",
+   "city": "Las Vegas"
   },
   {
    "address": "6111 S. Buffalo Drive, Suite 100, Las Vegas, NV",
@@ -358,7 +377,8 @@
    "source": "Basilico Ristorante Italiano (official site) · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Spaghetti & Meatballs $10",
-   "image": "img/basilico-spaghetti.jpg"
+   "image": "img/basilico-spaghetti.jpg",
+   "city": "Las Vegas"
   },
   {
    "address": "1031 S Rampart Blvd, Las Vegas, NV",
@@ -376,7 +396,8 @@
    "source": "Summerlin Happy Hours - Happy Hour Vegas · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "$5 Wine and Beer",
-   "image": "img/honey-salt.jpg"
+   "image": "img/honey-salt.jpg",
+   "city": "Las Vegas"
   },
   {
    "address": "967 Hancock Rd #15, Bullhead City, AZ",
@@ -394,7 +415,8 @@
    "source": "Jimmy's Burgers - Daily Specials Menu · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Daily Special #8: 12 Rolled Tacos for $10.95",
-   "image": "img/jimmys-rolled-tacos.jpg"
+   "image": "img/jimmys-rolled-tacos.jpg",
+   "city": "Bullhead City"
   },
   {
    "address": "865 Hancock Rd, Bullhead City, AZ",
@@ -412,7 +434,8 @@
    "source": "El Pinche Juan - FoodBevG (restaurant's Facebook posts) · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Taco Tuesday: Hard Shell Tacos for $1.99 each",
-   "image": "img/el-pinche-juan-tacos.jpg"
+   "image": "img/el-pinche-juan-tacos.jpg",
+   "city": "Bullhead City"
   },
   {
    "address": "1988 AZ-95 #6, Bullhead City, AZ",
@@ -430,7 +453,8 @@
    "source": "Happyplace Subs Menu & Prices - SelbyMenu · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Weekday Specials: Monday Az Club Panini for $11.99",
-   "image": "img/happyplace-panini.jpg"
+   "image": "img/happyplace-panini.jpg",
+   "city": "Bullhead City"
   },
   {
    "address": "2430 Highway 95, Bullhead City, AZ",
@@ -448,7 +472,8 @@
    "source": "Mohave Steakhouse - Foodyas (restaurant's Facebook posts) · checked Dec 20, 2026",
    "tag": "Independent",
    "title": "Date Night Dinner for Two for $50",
-   "image": "img/mohave-steakhouse.jpg"
+   "image": "img/mohave-steakhouse.jpg",
+   "city": "Bullhead City"
   },
   {
    "address": "Participating locations · Nationwide",
@@ -692,6 +717,101 @@
    "tag": "National chain",
    "title": "2 chili dogs & chili cheese fries",
    "image": "img/wiener-chili-cheese.jpg"
+  },
+  {
+   "business": "Casa Diaz Sabor a México",
+   "title": "Taco Tuesday — Street Taco Flight",
+   "price": "$10.00",
+   "priceNote": "Tuesdays, all day",
+   "description": "Four original street-style tacos with onion and cilantro — choice of carne asada, al pastor, carnitas, grilled chicken, chorizo or beef tinga. Fish Taco Duet $9 and Gourmet Taco Duo $11 on the same Tuesday menu.",
+   "address": "7041 Schaefer Ave, Chino, CA 91710",
+   "hours": "Tuesdays, all day",
+   "note": "From Casa Diaz's official Taco Tuesday menu.",
+   "cuisine": "Mexican",
+   "category": "meal",
+   "kind": "local",
+   "tag": "Independent",
+   "source": "Casa Diaz — official Taco Tuesday menu (casadiazrestaurant.com) · checked Dec 21, 2026",
+   "lat": 34.0325,
+   "lng": -117.6925,
+   "city": "Chino",
+   "image": "img/casadiaz-tacos.jpg"
+  },
+  {
+   "business": "Casa Diaz Sabor a México",
+   "title": "Happy hour — $3 off drinks",
+   "price": "$3 off",
+   "priceNote": "margaritas, draft beer, wine & tequila shots",
+   "description": "$3 off margaritas, draft beer, wine by the glass and tequila shots. Plus Thirsty Thursday $9 Classic Lime margaritas all day and Wine Wednesday $3 off wine by the glass.",
+   "address": "7041 Schaefer Ave, Chino, CA 91710",
+   "hours": "Mon-Fri 2-6 PM; Fri & Sat 8-11 PM; Sun 6-9 PM",
+   "note": "From Casa Diaz's official specials page.",
+   "cuisine": "Mexican",
+   "category": "happy_hour",
+   "kind": "local",
+   "tag": "Independent",
+   "source": "Casa Diaz — official specials page (casadiazrestaurant.com) · checked Dec 21, 2026",
+   "lat": 34.0325,
+   "lng": -117.6925,
+   "city": "Chino",
+   "image": "img/casadiaz-margaritas.jpg"
+  },
+  {
+   "business": "Tahoe Joe's · Chino",
+   "title": "Happy-hour Jackpot Nachos",
+   "price": "$7",
+   "priceNote": "happy-hour food $7-$9 · bar or patio only",
+   "description": "Jackpot Nachos, onion straws and loaded cabin fries are $7 at happy hour; fish tacos, railroad camp shrimp and spinach & artichoke dip $8; steak sliders, calamari and cheeseburger & fries $9. Drinks from $5.",
+   "address": "3968 Grand Ave, Chino, CA 91710",
+   "hours": "Mon-Fri 2-6 PM; Sat & Sun 11 AM-close",
+   "note": "Bar or patio only. Happy-hour menu checked against Tahoe Joe's official site.",
+   "cuisine": "American",
+   "category": "happy_hour",
+   "kind": "local",
+   "tag": "Regional steakhouse group",
+   "source": "Tahoe Joe's — official happy-hour menu (tahoejoes.com) · checked Dec 21, 2026",
+   "lat": 34.0327,
+   "lng": -117.6885,
+   "city": "Chino",
+   "image": "img/tahoejoes-nachos.jpg"
+  },
+  {
+   "business": "Islands Restaurant · Chino",
+   "title": "Happy-hour bites & drinks $3-$10",
+   "price": "$3-$10",
+   "priceNote": "throughout the whole restaurant",
+   "description": "Happy-hour eats include Beachside Sliders, street tacos, cheddar fries, onion rings, boneless wings & fries, quesadilla and Islands Nachitos — bites and drinks priced $3 to $10. Expanded football-season hours: all day Sunday, Mon & Thu 3 PM-close.",
+   "address": "3962 Grand Ave, Chino, CA 91710",
+   "hours": "Sun all day; Mon & Thu 3 PM-close; Tue/Wed/Fri/Sat 3-6:30 PM",
+   "note": "From Islands' official happy-hour page.",
+   "cuisine": "American",
+   "category": "happy_hour",
+   "kind": "local",
+   "tag": "Regional restaurant group",
+   "source": "Islands Restaurants — official happy-hour page (islandsrestaurants.com) · checked Dec 21, 2026",
+   "lat": 34.0324,
+   "lng": -117.6893,
+   "city": "Chino",
+   "image": "img/islands-burger.jpg"
+  },
+  {
+   "business": "Owen's Bistro",
+   "title": "Social Hour — $10 bites, $4 off cocktails",
+   "price": "$10",
+   "priceNote": "bites $10 & $14 · bar and lounge only",
+   "description": "Social Hour bites at $10 (Caesar salad, artichoke arancini, crab deviled eggs, pork meatballs, BBQ chicken sliders and more) and $14 (sticky pork belly bites, crispy shrimp, short rib fries), plus $4 off cocktails and $2 off select beer and wine.",
+   "address": "5210 D Street, Chino, CA 91710",
+   "hours": "Wed-Sat 8 PM-close",
+   "note": "Bar and lounge only. No photo on this card — Owen's official site serves no usable food photo, and we don't use stock photos.",
+   "cuisine": "American",
+   "category": "happy_hour",
+   "kind": "local",
+   "tag": "Independent",
+   "source": "Owen's Bistro — official Social Hour page (owensbistro.com) · checked Dec 21, 2026",
+   "lat": 34.0138,
+   "lng": -117.6914,
+   "city": "Chino",
+   "image": null
   }
  ],
  "note": "Seeded Dec 20, 2026 from the live Eat Local catalog (source-checked Dec 20, 2026). Local deals carry approximate city-center coordinates for distance estimates. National chain offers show a verified nearest address only where one is on file (Jurupa Valley / Eastvale area ZIPs); everywhere else they read 'Participating locations - Nationwide'.",
@@ -745,6 +865,11 @@
    "label": "Eastvale, CA",
    "lat": 33.963,
    "lng": -117.564
+  },
+  "91710": {
+   "label": "Chino, CA",
+   "lat": 34.0125,
+   "lng": -117.6844
   }
  }
 }

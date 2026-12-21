@@ -21,6 +21,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 STATIC = os.path.join(BASE, "static")
 DATA_DIR = os.environ.get("DATA_DIR", os.path.join(BASE, "data"))
 MEMBERS_FILE = os.path.join(DATA_DIR, "members.jsonl")
+COVERAGE_FILE = os.path.join(DATA_DIR, "coverage-requests.jsonl")
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 
 GOOGLE_CLIENT_ID = os.environ.get("GOOGLE_CLIENT_ID", "")
@@ -88,6 +89,46 @@ def save_member(email, name, zip_code, source):
     return rec
 
 
+def load_coverage():
+    reqs = []
+    if os.path.exists(COVERAGE_FILE):
+        with open(COVERAGE_FILE, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if line:
+                    try:
+                        reqs.append(json.loads(line))
+                    except json.JSONDecodeError:
+                        pass
+    return reqs
+
+
+def save_coverage_request(zip_code, city, state, lat, lng):
+    """Record an uncovered-ZIP scan request. One row per ZIP; repeat searches
+    bump hits/last_seen instead of duplicating the queue entry."""
+    zip_code = (zip_code or "").strip()
+    if not re.fullmatch(r"\d{5}", zip_code):
+        return None
+    os.makedirs(DATA_DIR, exist_ok=True)
+    reqs = load_coverage()
+    for r in reqs:
+        if r.get("zip") == zip_code:
+            r["hits"] = int(r.get("hits", 1)) + 1
+            r["last_seen"] = now_iso()
+            tmp = COVERAGE_FILE + ".tmp"
+            with open(tmp, "w", encoding="utf-8") as f:
+                for x in reqs:
+                    f.write(json.dumps(x) + "\n")
+            os.replace(tmp, COVERAGE_FILE)
+            return r
+    rec = {"zip": zip_code, "city": (city or "").strip(), "state": (state or "").strip(),
+           "lat": lat, "lng": lng, "first_seen": now_iso(), "last_seen": now_iso(),
+           "hits": 1, "status": "queued"}
+    with open(COVERAGE_FILE, "a", encoding="utf-8") as f:
+        f.write(json.dumps(rec) + "\n")
+    return rec
+
+
 def _rewrite(members):
     tmp = MEMBERS_FILE + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
@@ -140,12 +181,29 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json(404, {"found": False, "zip": zc})
             return self._json(200, {"found": True, "zip": zc, "lat": row[0], "lng": row[1],
                                     "city": row[2], "state": row[3]})
+        if path == "/api/nearest-zip":
+            try:
+                lat = float((qs.get("lat") or [""])[0]); lng = float((qs.get("lng") or [""])[0])
+            except Exception:
+                return self._json(400, {"error": "lat/lng required"})
+            best, bestd = None, 1e18
+            for zc, row in _load_zips().items():
+                dd = (row[0] - lat) ** 2 + (row[1] - lng) ** 2
+                if dd < bestd:
+                    bestd, best = dd, (zc, row)
+            if not best:
+                return self._json(404, {"found": False})
+            zc, row = best
+            return self._json(200, {"found": True, "zip": zc, "lat": row[0], "lng": row[1],
+                                    "city": row[2], "state": row[3]})
         if path == "/auth/google":
             return self.google_start()
         if path == "/auth/google/callback":
             return self.google_callback(qs)
         if path == "/admin/members":
             return self.admin_members(qs)
+        if path == "/admin/coverage":
+            return self.admin_coverage(qs)
         if path in ("/", "/index.html"):
             return self.serve_file(os.path.join(STATIC, "index.html"))
         if path == "/deals.json":
@@ -168,6 +226,23 @@ class Handler(BaseHTTPRequestHandler):
     # ---------- POST ----------
     def do_POST(self):
         parsed = urllib.parse.urlparse(self.path)
+        if parsed.path == "/api/request-coverage":
+            length = int(self.headers.get("Content-Length", 0) or 0)
+            raw = self.rfile.read(length) if length else b"{}"
+            try:
+                data = json.loads(raw.decode("utf-8"))
+            except Exception:
+                return self._json(400, {"error": "bad request"})
+            zc = (data.get("zip") or "").strip()
+            # Resolve city/state/coords server-side from the ZIP DB — never
+            # trust client-supplied place names for the research queue.
+            row = _load_zips().get(zc)
+            if not row:
+                return self._json(404, {"error": "unknown zip"})
+            rec = save_coverage_request(zc, row[2], row[3], row[0], row[1])
+            return self._json(200, {"ok": True, "queued": True, "zip": zc,
+                                    "city": row[2], "state": row[3],
+                                    "message": f"Scanning {row[2]}, {row[3]} — this ZIP is in the research queue."})
         if parsed.path == "/api/signup":
             length = int(self.headers.get("Content-Length", 0) or 0)
             raw = self.rfile.read(length) if length else b"{}"
@@ -252,6 +327,12 @@ class Handler(BaseHTTPRequestHandler):
                         m.get("source", ""), m.get("ts", "")])
         self._send(200, out.getvalue(), "text/csv; charset=utf-8",
                    {"Content-Disposition": "attachment; filename=eat-local-members.csv"})
+
+    def admin_coverage(self, qs):
+        pw = (qs.get("password") or [""])[0]
+        if not ADMIN_PASSWORD or not secrets.compare_digest(pw, ADMIN_PASSWORD):
+            return self._json(403, {"error": "forbidden"})
+        return self._json(200, {"queue": load_coverage()})
 
 
 if __name__ == "__main__":
