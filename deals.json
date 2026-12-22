@@ -508,8 +508,11 @@
    "image": "img/mcdonalds-mcchicken.jpg",
    "kind": "franchise",
    "nearest": {
+    "80202": "1350 W Colfax, Denver, CO 80204",
     "91710": "12625 Central Ave, Chino, CA 91710",
-    "91752": "8875 Limonite Ave, Jurupa Valley, CA"
+    "91750": "2269 Foothill Blvd, La Verne, CA 91750",
+    "91752": "8875 Limonite Ave, Jurupa Valley, CA",
+    "92008": "2185 Vista Way, Oceanside, CA 92054"
    },
    "note": "McValue menu · no coupon needed.",
    "price": "$5",
@@ -529,8 +532,11 @@
    "image": "img/mcdonalds-fries.jpg",
    "kind": "franchise",
    "nearest": {
+    "80202": "1350 W Colfax, Denver, CO 80204",
     "91710": "12625 Central Ave, Chino, CA 91710",
-    "91752": "8875 Limonite Ave, Jurupa Valley, CA"
+    "91750": "2269 Foothill Blvd, La Verne, CA 91750",
+    "91752": "8875 Limonite Ave, Jurupa Valley, CA",
+    "92008": "2185 Vista Way, Oceanside, CA 92054"
    },
    "note": "McDonald's app · MyMcDonald's Rewards.",
    "price": null,
@@ -550,8 +556,11 @@
    "image": "img/wendys-biggie-bag.jpg",
    "kind": "franchise",
    "nearest": {
+    "80202": "201 E 6th Ave, Denver, CO 80203",
     "91710": "15931 Pomona Rincon Road, Chino Hills, CA 91709",
-    "91752": "6336 Mission Blvd, Jurupa Valley, CA"
+    "91750": "1325 S Lonehill Ave, Glendora, CA 91740",
+    "91752": "6336 Mission Blvd, Jurupa Valley, CA",
+    "92008": "3705 Plaza Dr, Oceanside, CA 92056"
    },
    "note": "Biggie Deals value menu · no coupon needed.",
    "price": "$6",
@@ -571,8 +580,11 @@
    "image": "img/wendys-biggie-bites.jpg",
    "kind": "franchise",
    "nearest": {
+    "80202": "201 E 6th Ave, Denver, CO 80203",
     "91710": "15931 Pomona Rincon Road, Chino Hills, CA 91709",
-    "91752": "6336 Mission Blvd, Jurupa Valley, CA"
+    "91750": "1325 S Lonehill Ave, Glendora, CA 91740",
+    "91752": "6336 Mission Blvd, Jurupa Valley, CA",
+    "92008": "3705 Plaza Dr, Oceanside, CA 92056"
    },
    "note": "Biggie Deals value menu · no coupon needed.",
    "price": "$4",
@@ -592,8 +604,11 @@
    "image": "img/dominos-pizza.jpg",
    "kind": "franchise",
    "nearest": {
+    "80202": "1280 Grant Street, Denver, CO 80203",
     "91710": "12154 Central Ave, Chino, CA 91710",
-    "91752": "4955 Felspar Suite E, Jurupa Valley, CA"
+    "91750": "706 E Foothill Blvd, San Dimas, CA 91773",
+    "91752": "4955 Felspar Suite E, Jurupa Valley, CA",
+    "92008": "1854 Marron Ave Suite 102, Carlsbad, CA 92008"
    },
    "note": "Order on dominos.com or in the app · no code needed.",
    "price": "$6.99",
@@ -613,8 +628,11 @@
    "image": "img/dominos-carryout.jpg",
    "kind": "franchise",
    "nearest": {
+    "80202": "1280 Grant Street, Denver, CO 80203",
     "91710": "12154 Central Ave, Chino, CA 91710",
-    "91752": "4955 Felspar Suite E, Jurupa Valley, CA"
+    "91750": "706 E Foothill Blvd, San Dimas, CA 91773",
+    "91752": "4955 Felspar Suite E, Jurupa Valley, CA",
+    "92008": "1854 Marron Ave Suite 102, Carlsbad, CA 92008"
    },
    "note": "Order on dominos.com or in the app · no code needed.",
    "price": "$7.99",
@@ -634,8 +652,11 @@
    "image": "img/tacobell-luxe-classic.jpg",
    "kind": "franchise",
    "nearest": {
+    "80202": "1600 Glenarm Place, Denver, CO 80205",
     "91710": "12382 Central Avenue, Chino, CA 91710",
-    "91752": "7940 Limonite, Jurupa Valley, CA"
+    "91750": "1401 Foothill Blvd, La Verne, CA 91750",
+    "91752": "7940 Limonite, Jurupa Valley, CA",
+    "92008": "3845 Plaza Drive, Oceanside, CA 92056"
    },
    "note": "Luxe Cravings Boxes · no coupon needed.",
    "price": "$5",
@@ -655,8 +676,11 @@
    "image": "img/tacobell-luxe-supreme.jpg",
    "kind": "franchise",
    "nearest": {
+    "80202": "1600 Glenarm Place, Denver, CO 80205",
     "91710": "12382 Central Avenue, Chino, CA 91710",
-    "91752": "7940 Limonite, Jurupa Valley, CA"
+    "91750": "1401 Foothill Blvd, La Verne, CA 91750",
+    "91752": "7940 Limonite, Jurupa Valley, CA",
+    "92008": "3845 Plaza Drive, Oceanside, CA 92056"
    },
    "note": "Luxe Cravings Boxes · no coupon needed.",
    "price": "$7",
@@ -676,8 +700,11 @@
    "image": "img/burgerking-duo.jpg",
    "kind": "franchise",
    "nearest": {
+    "80202": "1717 West 38th Avenue, Denver, CO 80211",
     "91710": "5451 Philadelphia St, Chino, CA 91710",
-    "91752": "6835 Valley Way, Riverside, CA"
+    "91750": "2085 W Holt Ave, Pomona, CA 91768",
+    "91752": "6835 Valley Way, Riverside, CA",
+    "92008": "3405 Marron Rd, Oceanside, CA 92056"
    },
    "note": "Everyday value deal · no coupon needed.",
    "price": "$5",
@@ -699,7 +726,10 @@
    "lat": 33.99,
    "lng": -117.47,
    "nearest": {
-    "91710": "4103 Riverside Dr, Chino, CA 91710"
+    "80202": "3100 S Broadway, Englewood, CO 80110",
+    "91710": "4103 Riverside Dr, Chino, CA 91710",
+    "91750": "175 W Foothill Blvd, Pomona, CA 91767",
+    "92008": "1960 Oceanside Blvd, Oceanside, CA 92054"
    },
    "note": "Must show coupon at time of purchase. Regional coupon — Eastvale/Jurupa Valley area.",
    "price": "$5",
@@ -721,7 +751,10 @@
    "lat": 33.99,
    "lng": -117.47,
    "nearest": {
-    "91710": "4103 Riverside Dr, Chino, CA 91710"
+    "80202": "3100 S Broadway, Englewood, CO 80110",
+    "91710": "4103 Riverside Dr, Chino, CA 91710",
+    "91750": "175 W Foothill Blvd, Pomona, CA 91767",
+    "92008": "1960 Oceanside Blvd, Oceanside, CA 92054"
    },
    "note": "Must show coupon at time of purchase. Regional coupon — Eastvale/Jurupa Valley area.",
    "price": "$5",
@@ -743,7 +776,10 @@
    "lat": 33.99,
    "lng": -117.47,
    "nearest": {
-    "91710": "4103 Riverside Dr, Chino, CA 91710"
+    "80202": "3100 S Broadway, Englewood, CO 80110",
+    "91710": "4103 Riverside Dr, Chino, CA 91710",
+    "91750": "175 W Foothill Blvd, Pomona, CA 91767",
+    "92008": "1960 Oceanside Blvd, Oceanside, CA 92054"
    },
    "note": "Must show coupon at time of purchase. Regional coupon — Eastvale/Jurupa Valley area.",
    "price": "$3",
@@ -765,7 +801,10 @@
    "lat": 33.99,
    "lng": -117.47,
    "nearest": {
-    "91710": "4103 Riverside Dr, Chino, CA 91710"
+    "80202": "3100 S Broadway, Englewood, CO 80110",
+    "91710": "4103 Riverside Dr, Chino, CA 91710",
+    "91750": "175 W Foothill Blvd, Pomona, CA 91767",
+    "92008": "1960 Oceanside Blvd, Oceanside, CA 92054"
    },
    "note": "Must show coupon at time of purchase. Regional coupon — Eastvale/Jurupa Valley area.",
    "price": "$6",
@@ -874,10 +913,229 @@
    "tag": "Independent",
    "title": "Social Hour — $10 bites, $4 off cocktails",
    "url": "https://www.owensbistro.com/"
+  },
+  {
+   "address": "1539 17th St, Denver, CO 80202",
+   "business": "Jax Fish House & Oyster Bar",
+   "category": "happy_hour",
+   "city": "Denver",
+   "cuisine": "Seafood",
+   "description": "East Coast oyster, shucker's choice, on the Happy Hour menu. Also: West Coast oyster $3, Chile Lime Fish Tostada $8, Cup of Gumbo $8, Peel n' Eat Shrimp $9, Steamed PEI Mussels $10.",
+   "hours": "Tue-Sun 3:30-6:00 PM; All Night Monday 3:30 PM to close",
+   "kind": "local",
+   "lat": 39.75215829,
+   "lng": -104.99862795,
+   "note": "No usable real food photo on the business's official site — card ships without a photo rather than use a stock/fake photo.",
+   "price": "$2",
+   "priceNote": "$2 each, shucker's choice",
+   "source": "Jax Fish House official Happy Hour menu (jaxfishhouse.com) · checked Dec 22, 2026",
+   "tag": "Independent",
+   "title": "$2 East Coast Oysters — Happy Hour",
+   "url": "https://www.jaxfishhouse.com/menu/happy-hour/"
+  },
+  {
+   "address": "1634 18th Street, Denver, CO 80202",
+   "business": "Wynkoop Brewing Company",
+   "category": "happy_hour",
+   "city": "Denver",
+   "cuisine": "American",
+   "description": "Colorado's first brewpub happy hour: $5 chips and dip, mac and cheese and fries; $6 beef slider, beer-battered cauliflower, hummus; $7 wings, pretzel bites and firecracker shrimp; plus $2 off all beer, wine and well cocktails.",
+   "hours": "Mon-Fri 3-6 PM",
+   "kind": "local",
+   "lat": 39.7534827,
+   "lng": -104.99858375,
+   "note": "No usable real food photo on the business's official site — card ships without a photo rather than use a stock/fake photo.",
+   "price": "$5",
+   "priceNote": "small plates $5-$7; $2 off beer, wine & well cocktails",
+   "source": "Wynkoop Brewing Company official Happy Hour menu (wynkoop.com) · checked Dec 22, 2026",
+   "tag": "Independent",
+   "title": "Happy Hour $5-$7 Small Plates + $2 Off Drinks",
+   "url": "https://wynkoop.com/pool/"
+  },
+  {
+   "address": "1415 Market Street, Denver, CO 80202",
+   "business": "Rhein Haus Denver",
+   "category": "happy_hour",
+   "city": "Denver",
+   "cuisine": "German",
+   "description": "Bavarian beer hall happy hour: $7 select half liters and pints, $12 Rhein Haus Lager liters, $7 well cocktails and haus wine, $10 Old Fashioned.",
+   "hours": "Mon-Fri 3-6 PM",
+   "kind": "local",
+   "lat": 39.74831332,
+   "lng": -105.00052959,
+   "note": "No usable real food photo on the business's official site — card ships without a photo rather than use a stock/fake photo.",
+   "price": "$7",
+   "priceNote": "select half liters and pints $7; lager liters $12",
+   "source": "Rhein Haus Denver official site / Happy Hour drinks menu (rheinhausdenver.com) · checked Dec 22, 2026",
+   "tag": "Independent",
+   "title": "$7 Select Half Liters and Pints — Happy Hour",
+   "url": "https://www.rheinhausdenver.com/menu-bier"
+  },
+  {
+   "address": "2335 D Street, La Verne, CA 91750",
+   "business": "Lordsburg Taphouse & Grill",
+   "category": "happy_hour",
+   "city": "La Verne",
+   "cuisine": "American",
+   "description": "Taphouse Wings — Buffalo, BBQ, Firecracker, Lemon Pepper or K-Pop. Happy hour also: $2 off all adult drinks, starters and kids menu, plus $6 happy hour cocktails.",
+   "hours": "Mon all day 11:30 AM-11 PM; Tue-Fri 3-6 PM; Thu also 9 PM-close",
+   "image": "img/lordsburg-wings.jpg",
+   "kind": "local",
+   "lat": 34.1011701,
+   "lng": -117.77008089,
+   "note": "From Lordsburg's official happy-hour page.",
+   "price": "$15.25",
+   "priceNote": "$17.25 regular, $15.25 happy hour",
+   "source": "Lordsburg Taphouse official happy-hour page (lordsburgtaphouse.com) · checked Dec 22, 2026",
+   "tag": "Independent",
+   "title": "Happy Hour — Taphouse Wings",
+   "url": "https://www.lordsburgtaphouse.com/happy-hour"
+  },
+  {
+   "address": "2335 D Street, La Verne, CA 91750",
+   "business": "Lordsburg Taphouse & Grill",
+   "category": "meal",
+   "city": "La Verne",
+   "cuisine": "American",
+   "description": "Leopard Eats student menu: ten student favorites, $12 each, every day for University of La Verne students with ID. Tequila Tuesday: $6 house margaritas, $12 Modelo pitchers, trivia 7-9 PM.",
+   "hours": "Student menu every day; Tequila Tuesday on Tuesdays",
+   "image": "img/lordsburg-burger.jpg",
+   "kind": "local",
+   "lat": 34.1011701,
+   "lng": -117.77008089,
+   "note": "Student menu from Lordsburg's official site; ULV student ID required.",
+   "price": "$12.00",
+   "priceNote": "$12 each, ULV students with ID",
+   "source": "Lordsburg Taphouse official site (lordsburgtaphouse.com) · checked Dec 22, 2026",
+   "tag": "Independent",
+   "title": "Leopard Eats — $12 Student Menu",
+   "url": "https://www.lordsburgtaphouse.com/happy-hour"
+  },
+  {
+   "address": "2007 Foothill Blvd, La Verne, CA 91750",
+   "business": "Taste of Asia",
+   "category": "meal",
+   "city": "La Verne",
+   "cuisine": "Thai",
+   "description": "L1 Thai Basil lunch special — stir-fried ground chicken with onion, bell pepper and Thai basil, served with soup of the day, salad and steamed rice. Other lunch specials $14.50-$17.25 on the same menu.",
+   "hours": "Lunch specials Tue-Fri 11 AM-3 PM",
+   "kind": "local",
+   "lat": 34.11443209,
+   "lng": -117.76646723,
+   "note": "No usable real food photo on the business's official site — card ships without a photo rather than use a stock/fake photo. Take-out does not include soup; not available holidays.",
+   "price": "$14.95",
+   "priceNote": "lunch special, with soup, salad and rice",
+   "source": "Taste of Asia official menu (tasteofasialaverne.com) · checked Dec 22, 2026",
+   "tag": "Independent",
+   "title": "Lunch Special — Thai Basil",
+   "url": "https://tasteofasialaverne.com/menu/mobile-menu/"
+  },
+  {
+   "address": "2124 Bonita Ave, La Verne, CA 91750",
+   "business": "Fourth Street Mill",
+   "category": "meal",
+   "city": "La Verne",
+   "cuisine": "American",
+   "description": "Ground Beef Burger from the official regular menu. Also on the menu: Veggie Burger $12.50, BLAT Po Boy $12.00, Cheese Quesadilla $9.00, House Fries $7.50.",
+   "hours": "Regular menu",
+   "kind": "local",
+   "lat": 34.10128289,
+   "lng": -117.76937168,
+   "note": "No usable real food photo on the business's official site — card ships without a photo rather than use a stock/fake photo.",
+   "price": "$15.00",
+   "priceNote": "regular menu price",
+   "source": "Fourth Street Mill official menu (fourthstreetmill.com) · checked Dec 22, 2026",
+   "tag": "Independent",
+   "title": "Ground Beef Burger",
+   "url": "https://www.fourthstreetmill.com/menus/"
+  },
+  {
+   "address": "377 Carlsbad Village Dr, Carlsbad, CA 92008",
+   "business": "Señor Grubby's",
+   "category": "happy_hour",
+   "city": "Carlsbad",
+   "cuisine": "Mexican",
+   "description": "Five tacos loaded with your choice of savory carnitas or flavorful al pastor for $10 at happy hour; also $1 off drafts on the same page.",
+   "hours": "Happy Hour 3-6 PM daily",
+   "image": "img/grubbys-tacos.jpg",
+   "kind": "local",
+   "lat": 33.158682,
+   "lng": -117.349989,
+   "note": "Dine-in; pricing subject to change.",
+   "price": "$10",
+   "priceNote": "5 tacos for $10, carnitas or al pastor",
+   "source": "Señor Grubby's official happy-hour page (eatgrubbys.com) · checked Dec 22, 2026",
+   "tag": "Independent",
+   "title": "Happy Hour — 5 Tacos for $10",
+   "url": "https://eatgrubbys.com/menu/happy-hour/"
+  },
+  {
+   "address": "377 Carlsbad Village Dr, Carlsbad, CA 92008",
+   "business": "Señor Grubby's",
+   "category": "meal",
+   "city": "Carlsbad",
+   "cuisine": "Mexican",
+   "description": "$2 tacos all day every Taco Tuesday in Carlsbad Village — Pollo Asado, Carnitas, Choriqueso, al Pastor, Fish or Quesabirria.",
+   "hours": "All day Tuesdays",
+   "image": "img/grubbys-tacos.jpg",
+   "kind": "local",
+   "lat": 33.158682,
+   "lng": -117.349989,
+   "note": "From Señor Grubby's official Carlsbad location page.",
+   "price": "$2",
+   "priceNote": "$2 tacos all day Tuesdays",
+   "source": "Señor Grubby's official Carlsbad location page (eatgrubbys.com) · checked Dec 22, 2026",
+   "tag": "Independent",
+   "title": "Taco Tuesday — $2 Tacos All Day",
+   "url": "https://eatgrubbys.com/carlsbad-location/"
+  },
+  {
+   "address": "660 Carlsbad Village Dr, Carlsbad, CA 92008",
+   "business": "Le Papagayo Carlsbad",
+   "category": "happy_hour",
+   "city": "Carlsbad",
+   "cuisine": "Mediterranean",
+   "description": "Happy-hour taco — birria, chicken, mahi mahi, carnitas, shrimp or carne asada; corn tortilla, cabbage, chipotle crema, salsa fresca, fried cheese, cotija, micro cilantro, pickled onion; add avocado $1. Happy-hour menu also lists all draft beers $5-$8.",
+   "hours": "Happy Hour Sun-Thu 3:30-5:30 PM; Tue all-night happy hour 3:30 PM to close",
+   "kind": "local",
+   "lat": 33.160648,
+   "lng": -117.347094,
+   "note": "No usable real food photo on the business's official site — card ships without a photo rather than use a stock/fake photo.",
+   "price": "$8",
+   "priceNote": "happy-hour taco $8",
+   "source": "Le Papagayo official dinner menu, Carlsbad (lepapagayocarlsbad.com) · checked Dec 22, 2026",
+   "tag": "Independent",
+   "title": "Happy Hour Taco",
+   "url": "https://cdn.prod.website-files.com/64cb0b8fce203c967366aea3/6a556b92143b7e81b46d872b_Dinner%20Carlsbad%20July%202026_r13.pdf"
+  },
+  {
+   "address": "2777 Roosevelt St, Carlsbad, CA 92008",
+   "business": "Hennessey's Tavern · Carlsbad",
+   "category": "happy_hour",
+   "city": "Carlsbad",
+   "cuisine": "American",
+   "description": "$8 happy-hour snacks: Bavarian Pretzel Bites, Chicken Lemongrass Potstickers, Seared Ahi Tacos, Crispy Fried Pickle Spear, Korean BBQ Chicken Bites. Drinks $7-$11 tiers on the same page.",
+   "hours": "Happy Hour Mon-Fri 4-7 PM",
+   "image": "img/hennesseys-happyhour.jpg",
+   "kind": "local",
+   "lat": 33.162172,
+   "lng": -117.349512,
+   "note": "Regional tavern group; Carlsbad location.",
+   "price": "$8",
+   "priceNote": "$8 snacks; drinks from $7",
+   "source": "Hennessey's Tavern official happy-hour page (hennesseystavern.com) · checked Dec 22, 2026",
+   "tag": "Local chain",
+   "title": "Happy Hour $8 Snacks",
+   "url": "https://www.hennesseystavern.com/happy-hour"
   }
  ],
  "note": "Seeded Dec 20, 2026 from the live Eat Local catalog (source-checked Dec 20, 2026). Local deals carry approximate city-center coordinates for distance estimates. National chain offers show a verified nearest address only where one is on file (Jurupa Valley / Eastvale area ZIPs); everywhere else they read 'Participating locations - Nationwide'.",
  "zipCenters": {
+  "80202": {
+   "label": "Denver, CO",
+   "lat": 39.7491,
+   "lng": -104.9946
+  },
   "86442": {
    "label": "Bullhead City, AZ",
    "lat": 35.135,
@@ -897,6 +1155,11 @@
    "label": "Chino, CA",
    "lat": 34.0125,
    "lng": -117.6844
+  },
+  "91750": {
+   "label": "La Verne, CA",
+   "lat": 34.1159,
+   "lng": -117.7708
   },
   "91752": {
    "label": "Mira Loma, CA",
@@ -922,6 +1185,11 @@
    "label": "West Covina, CA",
    "lat": 34.07,
    "lng": -117.965
+  },
+  "92008": {
+   "label": "Carlsbad, CA",
+   "lat": 33.1602,
+   "lng": -117.325
   },
   "92860": {
    "label": "Norco, CA",
