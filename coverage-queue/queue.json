@@ -1,6 +1,77 @@
 {
-  "note": "Checked-in mirror of the coverage research queue. Live requests land in $DATA_DIR/coverage-requests.jsonl on the server (owner view: /admin/coverage). Sync new ZIPs here when working the queue.",
-  "queue": [
-    {"zip": "91710", "city": "Chino", "state": "CA", "status": "done", "requested": "2026-12-21", "completed": "2026-12-21", "deals_added": 5, "businesses": ["Casa Diaz Sabor a México", "Tahoe Joe's · Chino", "Islands Restaurant · Chino", "Owen's Bistro"]}
-  ]
+ "note": "Checked-in mirror of the coverage research queue. Live requests land in $DATA_DIR/coverage-requests.jsonl on the server (owner view: /admin/coverage). Sync new ZIPs here when working the queue.",
+ "queue": [
+  {
+   "businesses": [
+    "Casa Diaz Sabor a México",
+    "Tahoe Joe's · Chino",
+    "Islands Restaurant · Chino",
+    "Owen's Bistro"
+   ],
+   "city": "Chino",
+   "completed": "2026-12-21",
+   "deals_added": 5,
+   "requested": "2026-12-21",
+   "state": "CA",
+   "status": "done",
+   "zip": "91710"
+  },
+  {
+   "businesses": [
+    "Jax Fish House & Oyster Bar",
+    "Wynkoop Brewing Company",
+    "Rhein Haus Denver"
+   ],
+   "city": "Denver",
+   "completed": "2026-12-22",
+   "deals_added": 3,
+   "requested": "2026-12-21",
+   "state": "CO",
+   "status": "done",
+   "zip": "80202"
+  },
+  {
+   "businesses": [
+    "Lordsburg Taphouse & Grill",
+    "Taste of Asia",
+    "Fourth Street Mill"
+   ],
+   "city": "La Verne",
+   "completed": "2026-12-22",
+   "deals_added": 4,
+   "requested": "2026-12-21",
+   "state": "CA",
+   "status": "done",
+   "zip": "91750"
+  },
+  {
+   "businesses": [
+    "Señor Grubby's",
+    "Le Papagayo Carlsbad",
+    "Hennessey's Tavern · Carlsbad"
+   ],
+   "city": "Carlsbad",
+   "completed": "2026-12-22",
+   "deals_added": 4,
+   "requested": "2026-12-21",
+   "state": "CA",
+   "status": "done",
+   "zip": "92008"
+  },
+  {
+   "city": "Ontario",
+   "requested": "2026-12-21",
+   "state": "CA",
+   "status": "done",
+   "zip": "91761",
+   "completed": "2026-12-23",
+   "deals_added": 6,
+   "businesses": [
+    "Benihana Ontario",
+    "El Torito · Ontario",
+    "The Original Vince's Spaghetti",
+    "Heroes Restaurant and Brewhouse - Ontario"
+   ]
+  }
+ ]
 }
