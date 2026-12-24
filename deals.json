@@ -513,7 +513,7 @@
     "91750": "2269 Foothill Blvd, La Verne, CA 91750",
     "91752": "8875 Limonite Ave, Jurupa Valley, CA",
     "92008": "2185 Vista Way, Oceanside, CA 92054",
-    "91761": "1752 S Euclid Ave, Ontario, CA 91762"
+    "91761": "1752 S Euclid Ave, Ontario, CA 91762", "10001": "490 8th Ave, New York, NY 10001"
    },
    "note": "McValue menu · no coupon needed.",
    "price": "$5",
@@ -538,7 +538,7 @@
     "91750": "2269 Foothill Blvd, La Verne, CA 91750",
     "91752": "8875 Limonite Ave, Jurupa Valley, CA",
     "92008": "2185 Vista Way, Oceanside, CA 92054",
-    "91761": "1752 S Euclid Ave, Ontario, CA 91762"
+    "91761": "1752 S Euclid Ave, Ontario, CA 91762", "10001": "490 8th Ave, New York, NY 10001"
    },
    "note": "McDonald's app · MyMcDonald's Rewards.",
    "price": null,
@@ -563,7 +563,7 @@
     "91750": "1325 S Lonehill Ave, Glendora, CA 91740",
     "91752": "6336 Mission Blvd, Jurupa Valley, CA",
     "92008": "3705 Plaza Dr, Oceanside, CA 92056",
-    "91761": "1890 E G St, Ontario, CA 91764"
+    "91761": "1890 E G St, Ontario, CA 91764", "10001": "462 7th Ave, New York, NY 10018"
    },
    "note": "Biggie Deals value menu · no coupon needed.",
    "price": "$6",
@@ -588,7 +588,7 @@
     "91750": "1325 S Lonehill Ave, Glendora, CA 91740",
     "91752": "6336 Mission Blvd, Jurupa Valley, CA",
     "92008": "3705 Plaza Dr, Oceanside, CA 92056",
-    "91761": "1890 E G St, Ontario, CA 91764"
+    "91761": "1890 E G St, Ontario, CA 91764", "10001": "462 7th Ave, New York, NY 10018"
    },
    "note": "Biggie Deals value menu · no coupon needed.",
    "price": "$4",
@@ -613,7 +613,7 @@
     "91750": "706 E Foothill Blvd, San Dimas, CA 91773",
     "91752": "4955 Felspar Suite E, Jurupa Valley, CA",
     "92008": "1854 Marron Ave Suite 102, Carlsbad, CA 92008",
-    "91761": "2550 S Vineyard Ave, Ontario, CA 91761"
+    "91761": "2550 S Vineyard Ave, Ontario, CA 91761", "10001": "170 W 23rd St, New York, NY 10011"
    },
    "note": "Order on dominos.com or in the app · no code needed.",
    "price": "$6.99",
@@ -638,7 +638,7 @@
     "91750": "706 E Foothill Blvd, San Dimas, CA 91773",
     "91752": "4955 Felspar Suite E, Jurupa Valley, CA",
     "92008": "1854 Marron Ave Suite 102, Carlsbad, CA 92008",
-    "91761": "2550 S Vineyard Ave, Ontario, CA 91761"
+    "91761": "2550 S Vineyard Ave, Ontario, CA 91761", "10001": "170 W 23rd St, New York, NY 10011"
    },
    "note": "Order on dominos.com or in the app · no code needed.",
    "price": "$7.99",
@@ -663,7 +663,7 @@
     "91750": "1401 Foothill Blvd, La Verne, CA 91750",
     "91752": "7940 Limonite, Jurupa Valley, CA",
     "92008": "3845 Plaza Drive, Oceanside, CA 92056",
-    "91761": "2544 S Archibald Ave, Ontario, CA 91761"
+    "91761": "2544 S Archibald Ave, Ontario, CA 91761", "10001": "390 8th Avenue, New York, NY 10001"
    },
    "note": "Luxe Cravings Boxes · no coupon needed.",
    "price": "$5",
@@ -688,7 +688,7 @@
     "91750": "1401 Foothill Blvd, La Verne, CA 91750",
     "91752": "7940 Limonite, Jurupa Valley, CA",
     "92008": "3845 Plaza Drive, Oceanside, CA 92056",
-    "91761": "2544 S Archibald Ave, Ontario, CA 91761"
+    "91761": "2544 S Archibald Ave, Ontario, CA 91761", "10001": "390 8th Avenue, New York, NY 10001"
    },
    "note": "Luxe Cravings Boxes · no coupon needed.",
    "price": "$7",
@@ -713,7 +713,7 @@
     "91750": "2085 W Holt Ave, Pomona, CA 91768",
     "91752": "6835 Valley Way, Riverside, CA",
     "92008": "3405 Marron Rd, Oceanside, CA 92056",
-    "91761": "2402 S Grove Ave, Ontario, CA 91761"
+    "91761": "2402 S Grove Ave, Ontario, CA 91761", "10001": "327 West 42nd Street, New York, NY 10036"
    },
    "note": "Everyday value deal · no coupon needed.",
    "price": "$5",
@@ -1259,9 +1259,7 @@
    "source": "Heroes Ontario official menu (heroesontario.com) · checked Dec 23, 2026",
    "tag": "Local chain — Ontario location",
    "title": "1/2 Order of Our Famous Cheese Bread",
-   "url": "https://www.heroesontario.com/menus/appetizers?location=ontario-heroes"
-  }
- ],
+   "url": "https://www.heroesontario.com/menus/appetizers?location=ontario-heroes"}, {"address": "253 5th Ave, New York, NY 10016", "business": "John Doe Craft Bar & Kitchen", "category": "happy_hour", "city": "New York", "cuisine": "American", "description": "Nine-hour daily happy hour in NoMad: $1 oysters for the whole window, plus $5 house pints, $7 house wine and well drinks, and $12 featured cocktails. Taco & Tequila Tuesday tacos are also $8 on the same official menu.", "hours": "Happy Hour daily 11 AM-8 PM", "kind": "local", "lat": 40.74477, "lng": -73.98701, "note": "No usable real food photo on the business's official site — card ships without a photo rather than use a stock/fake photo.", "price": "$1", "priceNote": "$1 oysters daily 11 AM-8 PM; drinks $5-$12", "source": "John Doe Craft Bar & Kitchen official menu (johndoenyc.com) · checked Dec 24, 2026", "tag": "Independent", "title": "$1 Oysters — Daily Happy Hour 11 AM-8 PM", "url": "https://www.johndoenyc.com/menu/"}, {"address": "206 W 23rd St, New York, NY 10011", "business": "Jake's Saloon", "category": "happy_hour", "city": "New York", "cuisine": "American", "description": "Chelsea bar & grill happy hour: $10 happy-hour food — mac & cheese bites, jalapeño poppers, mozzarella sticks, loaded tots — plus $5 Bud Light, $6 Tricky Ale, $7 wells, $9 wine, $10 Cosmopolitan.", "hours": "Happy Hour Mon-Fri 4-6 PM", "kind": "local", "lat": 40.744062, "lng": -73.996214, "note": "No usable real food photo on the business's official site — card ships without a photo rather than use a stock/fake photo.", "price": "$10", "priceNote": "happy-hour food $10 each; drinks $5-$10", "source": "Jake's Saloon official happy-hour menu (jakessaloonnyc.com) · checked Dec 24, 2026", "tag": "Independent", "title": "Happy Hour Food $10 Each", "url": "http://jakessaloonnyc.com/menus/happyhours.pdf"}, {"address": "265 W 23rd St, New York, NY 10011", "business": "Urban Vegan Kitchen", "category": "happy_hour", "city": "New York", "cuisine": "Vegan", "description": "100% vegan Chelsea restaurant with an all-day weekday happy hour and a different $10 drink each day — martinis Mon, margaritas Tue, old fashioneds Wed, sangria Thu, Prosecco Fri — plus $10 weekend mimosas until 4 PM.", "hours": "Happy Hour all day Mon-Fri; Sat-Sun until 4 PM", "kind": "local", "lat": 40.74514, "lng": -73.99771, "note": "No usable real food photo confirmed on the business's official site — card ships without a photo rather than use a stock/fake photo.", "price": "$10", "priceNote": "$10 rotating drink specials; $10 weekend mimosas", "source": "Urban Vegan Kitchen official FAQ page (urbanvegankitchen.com) · checked Dec 24, 2026", "tag": "Independent", "title": "$10 Happy Hour Drink Specials — All Day Mon-Fri", "url": "https://www.urbanvegankitchen.com/faqs"}, {"address": "32 E 21st St, New York, NY 10010", "business": "Tappo NYC Thin Crust Pizza", "category": "meal", "city": "New York", "cuisine": "Italian", "description": "Flatiron thin-crust pizza spot with weekday lunch specials (takeout only): any lunch pasta $16, plain slice $3, two slices $5, slice + small house salad $8. Tue-Sun 3-6 PM: free large plain pizza with a pitcher of beer or bottle of wine.", "hours": "Lunch specials Mon-Fri 11:30 AM-3:30 PM (takeout only)", "image": "img/tappo-pizza.jpg", "kind": "local", "lat": 40.739306, "lng": -73.988762, "note": "Photo from Tappo's official site, viewed Dec 24, 2026. Lunch specials takeout only, no delivery.", "price": "$16", "priceNote": "lunch special pasta $16; slices from $3", "source": "Tappo NYC official menu (nycthincrust.com) · checked Dec 24, 2026", "tag": "Independent", "title": "Lunch Special Pasta $16", "url": "https://www.nycthincrust.com/tappo-menus-2/"}],
  "note": "Seeded Dec 20, 2026 from the live Eat Local catalog (source-checked Dec 20, 2026). Local deals carry approximate city-center coordinates for distance estimates. National chain offers show a verified nearest address only where one is on file (Jurupa Valley / Eastvale area ZIPs); everywhere else they read 'Participating locations - Nationwide'.",
  "zipCenters": {
   "80202": {
@@ -1334,10 +1332,6 @@
    "lat": 33.963,
    "lng": -117.564
   },
-  "91761": {
-   "label": "Ontario, CA",
-   "lat": 34.0316,
-   "lng": -117.6187
-  }
+  "91761": {"label": "Ontario, CA", "lat": 34.0316, "lng": -117.6187}, "10001": {"label": "New York, NY", "lat": 40.7484, "lng": -73.9967}
  }
 }
