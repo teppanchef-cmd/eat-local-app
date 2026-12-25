@@ -3,9 +3,9 @@
  "queue": [
   {
    "businesses": [
-    "Casa Diaz Sabor a México",
-    "Tahoe Joe's · Chino",
-    "Islands Restaurant · Chino",
+    "Casa Diaz Sabor a M\u00e9xico",
+    "Tahoe Joe's \u00b7 Chino",
+    "Islands Restaurant \u00b7 Chino",
     "Owen's Bistro"
    ],
    "city": "Chino",
@@ -46,9 +46,9 @@
   },
   {
    "businesses": [
-    "Señor Grubby's",
+    "Se\u00f1or Grubby's",
     "Le Papagayo Carlsbad",
-    "Hennessey's Tavern · Carlsbad"
+    "Hennessey's Tavern \u00b7 Carlsbad"
    ],
    "city": "Carlsbad",
    "completed": "2026-12-22",
@@ -59,17 +59,49 @@
    "zip": "92008"
   },
   {
+   "businesses": [
+    "Benihana Ontario",
+    "El Torito \u00b7 Ontario",
+    "The Original Vince's Spaghetti",
+    "Heroes Restaurant and Brewhouse - Ontario"
+   ],
    "city": "Ontario",
+   "completed": "2026-12-23",
+   "deals_added": 6,
    "requested": "2026-12-21",
    "state": "CA",
    "status": "done",
-   "zip": "91761",
-   "completed": "2026-12-23",
-   "deals_added": 6,
+   "zip": "91761"
+  },
+  {
    "businesses": [
-    "Benihana Ontario",
-    "El Torito · Ontario",
-    "The Original Vince's Spaghetti",
-    "Heroes Restaurant and Brewhouse - Ontario"]}, {"businesses": ["John Doe Craft Bar & Kitchen", "Jake's Saloon", "Urban Vegan Kitchen", "Tappo NYC Thin Crust Pizza"], "city": "New York", "completed": "2026-12-24", "deals_added": 4, "requested": "2026-12-23", "state": "NY", "status": "done", "zip": "10001"}
+    "John Doe Craft Bar & Kitchen",
+    "Jake's Saloon",
+    "Urban Vegan Kitchen",
+    "Tappo NYC Thin Crust Pizza"
+   ],
+   "city": "New York",
+   "completed": "2026-12-24",
+   "deals_added": 4,
+   "requested": "2026-12-23",
+   "state": "NY",
+   "status": "done",
+   "zip": "10001"
+  },
+  {
+   "businesses": [
+    "Cafe Ba-Ba-Reeba!",
+    "Ramen-san \u00b7 Lincoln Park",
+    "Summer House Santa Monica \u00b7 Chicago",
+    "Beck's Chicago"
+   ],
+   "city": "Chicago",
+   "completed": "2026-12-25",
+   "deals_added": 4,
+   "requested": "2026-12-24",
+   "state": "IL",
+   "status": "done",
+   "zip": "60614"
+  }
  ]
 }
